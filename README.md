@@ -24,6 +24,7 @@ Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión 
 | [0.6](output/FLESH_CODE_Inicio_v06.html) | Nueva música de inicio y selección | En escucha |
 | [0.7](output/FLESH_CODE_Inicio_v07.html) | Menú de modos y selección local de dos jugadores | Demo hasta la confirmación |
 | [0.8](output/FLESH_CODE_Inicio_v08.html) | Apertura, logotipo propio y Still Pulse | Demo hasta la confirmación |
+| [0.8.1](output/FLESH_CODE_Inicio_v081.html) | Fundido a negro más lento (6,85 s de apertura) | Demo hasta la confirmación |
 
 Reconstruí las cuatro primeras versiones a partir de los archivos conservados. Las fechas de los commits corresponden al archivo de los prototipos. Las pruebas intermedias sin archivo propio quedan descritas en el diario.
 

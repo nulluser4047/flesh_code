@@ -75,3 +75,5 @@ En la 0.7 puse Break the Code (Band Mix) en la portada. Después de START suena 
 Quise que lo primero que se viera fuera el nombre del juego, solo, en el centro de la pantalla negra. Dibujé las letras con cortes diagonales y repetí las dos barras rojas del logo en el menú. Para la portada elegí las miradas de Nara y Elías enfrentadas, con una trama de puntos como la de un manga impreso.
 
 En la selección me gustó la idea de que el personaje recupere el color cuando paso por su retrato. También cambié la música. Neon Silence no me convencía, así que probé una versión más tranquila de la melodía de Break the Code. La llamé Still Pulse. En la 0.8 se puede elegir el modo y confirmar el personaje. El combate queda para otra etapa.
+
+Al probar la 0.8 sentí que el logo desaparecía demasiado rápido. En la 0.8.1 alargué la apertura cuatro segundos. El fundido a negro dura casi cuatro segundos y puedo saltarlo con Enter o un clic.
