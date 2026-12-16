@@ -10,7 +10,7 @@ Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antig
 
 ## Cómo probarlo
 
-Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. En la 0.4, activá el sonido y presioná Enter para ir a la selección. La prueba de combate sigue disponible en la 0.2.
+Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. En la 0.5, activá el sonido y presioná Enter para ir a la selección. La prueba de combate sigue disponible en la 0.2.
 
 ## Historial recuperado
 
@@ -20,8 +20,9 @@ Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión 
 | [Cambios](https://github.com/nulluser4047/flesh_code/commit/906062a3f99f2c1dd1813f052d6c5609ae98817f) · [0.2](versiones/FLESH_CODE_Elias_v02.html) | Elías contra la CPU, con [nueve poses y un retrato](arte/pruebas-elias) | Proporciones en revisión |
 | [Cambios](https://github.com/nulluser4047/flesh_code/commit/8b3094bc7fac87a781f2f458699d15c9ed3d5d99) · [0.3](versiones/FLESH_CODE_Inicio_v03.html) | Inicio y selección de seis personajes con [retratos y cuerpos](arte/seleccion) | Sin combate |
 | [Cambios](https://github.com/nulluser4047/flesh_code/commit/ab14d485f9b0ab062cd4371ae33570e0798e7d0c) · [0.4](output/FLESH_CODE_Inicio_v04.html) | Dos temas y efectos de navegación | Falta prueba de escucha |
+| [0.5](output/FLESH_CODE_Inicio_v05.html) | Efecto de START y ajuste de la transición musical | Clic y Enter probados en Chrome |
 
-Reconstruí las cuatro versiones a partir de los archivos conservados. Las fechas de los commits corresponden al archivo de los prototipos. Las pruebas intermedias sin archivo propio quedan descritas en el diario.
+Reconstruí las cuatro primeras versiones a partir de los archivos conservados. Las fechas de los commits corresponden al archivo de los prototipos. Las pruebas intermedias sin archivo propio quedan descritas en el diario.
 
 ## Audio y pruebas
 

@@ -53,3 +53,7 @@ FLESH_CODE_Inicio_v04.html — prototipo autónomo con los recursos integrados.
 ### 16 de diciembre — Archivo del juego
 
 Creé el repositorio público [flesh_code](https://github.com/nulluser4047/flesh_code) y el [proyecto de producción](https://github.com/users/nulluser4047/projects/4/views/1). Recuperé las cuatro versiones de navegador y separé los retratos, los cuerpos, las poses de Elías y la música. El [plan](../PLAN.md) reúne siete tareas con prioridades y criterios de cierre. Me queda comprobar la vinculación del tablero con las tareas.
+
+## 16 de diciembre de 2026 — Sonido de inicio
+
+v0.5 — Refuerzo de START con golpe grave, cinco notas ascendentes y eco. La música de selección entra gradualmente. Probé el cambio de pantalla con clic y Enter en Chrome y el regreso con Escape. Queda pendiente evaluar de oído el volumen del efecto.
