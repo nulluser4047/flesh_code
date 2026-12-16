@@ -61,3 +61,7 @@ v0.5 — Refuerzo de START con golpe grave, cinco notas ascendentes y eco. La m�
 ## 16 de diciembre de 2026 — Segunda propuesta musical
 
 La música de la primera prueba no me sonaba a retrowave. En la versión 0.6 cambié las dos pistas. After Dark (102 BPM) presenta la melodía desde el arranque. Midnight Circuit (120 BPM) acompaña la selección. Las dos tienen 24 compases, bajo en octavas, caja con reverberación cortada y sintetizadores estéreo. Conservé el efecto de START. Quiero escuchar la transición y decidir si esta dirección funciona para el juego.
+
+## 16 de diciembre — Break the Code
+
+Probé una idea de power metal a 172 BPM. Me gustó el aire de videojuego clásico de la [primera maqueta](../maquetas/Break_the_Code.mp3), pero los instrumentos sonaban demasiado MIDI. Para comparar preparé una [segunda mezcla](../maquetas/Break_the_Code_Band.mp3) con guitarras modeladas, vibrato, ataques distintos y batería con variaciones de tiempo e intensidad. Las dos son versiones virtuales. El juego sigue con la música de la 0.6.
