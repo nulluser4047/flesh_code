@@ -10,7 +10,7 @@ Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antig
 
 ## Cómo probarlo
 
-Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. En la 0.8, activá el sonido y presioná Enter para elegir un modo. La prueba de combate sigue disponible en la 0.2.
+Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. En la 0.15, activá el sonido y presioná Enter para elegir un modo. La prueba de combate sigue disponible en la 0.2.
 
 ## Historial recuperado
 
@@ -25,6 +25,7 @@ Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión 
 | [0.7](output/FLESH_CODE_Inicio_v07.html) | Menú de modos y selección local de dos jugadores | Demo hasta la confirmación |
 | [0.8](output/FLESH_CODE_Inicio_v08.html) | Apertura, logotipo propio y Still Pulse | Demo hasta la confirmación |
 | [0.8.1](output/FLESH_CODE_Inicio_v081.html) | Fundido a negro más lento (6,85 s de apertura) | Demo hasta la confirmación |
+| [0.15](output/FLESH_CODE_v015.html) | VS, Andén 03, barras, poses y combate | Cuatro modos de prueba |
 
 Reconstruí las cuatro primeras versiones a partir de los archivos conservados. Las fechas de los commits corresponden al archivo de los prototipos. Las pruebas intermedias sin archivo propio quedan descritas en el diario.
 
@@ -41,3 +42,18 @@ En la 0.6 uso [After Dark](output/After_Dark.mp3) y [Midnight Circuit](output/Mi
 [System Awakening](output/01_System_Awakening.mp3) abre el juego a 96 BPM. [Choose Your Protocol](output/02_Choose_Your_Protocol.mp3) acompaña la selección a 116 BPM.
 
 Desde la raíz, uso `node test_audio.js` para simular la navegación. Para reconstruir el HTML con las pistas existentes uso `python integrate.py`. El generador `compose.py` requiere NumPy, SciPy y FFmpeg. Trabajo en una copia para conservar los originales.
+
+## Combate en el Andén 03
+
+En Historia hay tres duelos por personaje. En Contra CPU el rival se sortea y en Entrenamiento queda quieto, sin límite de tiempo. Combate local usa un teclado compartido.
+
+| Acción | J1 | J2 |
+|---|---|---|
+| Caminar, saltar, agacharse | A D, W, S | ← →, ↑, ↓ |
+| Puño corto y largo | J K | 1 2 |
+| Patada corta y larga | U I | 4 5 |
+| Guardia y especial con energía completa | L O | 3 6 |
+
+P abre la pausa. Enter permite saltar la presentación o confirmar la revancha. Esc desde la pausa vuelve a la selección.
+
+Desde la raíz ejecuto `python arena/build.py` para armar la versión autónoma y `node arena/test.cjs` para probar los movimientos y los resultados. El acorde ya está en el repositorio. Para volver a generarlo uso `python arena/chord.py` con las dependencias de Still Pulse.

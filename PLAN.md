@@ -33,3 +33,7 @@ Contrastar Suéltame con las fichas y la cronología. Registrar contradicciones 
 ## Cierre de cada sesión
 
 Anoto qué cambié, por qué, qué probé y qué queda pendiente en el diario. Conservo cada versión jugable con su propio registro en Git, enlazo el cambio a su tarea y archivo las pruebas de arte antes de reemplazarlas.
+
+## 0.15 · Prueba en navegador
+
+Integré el versus, Andén 03, vida y energía, las poses de Elías, desplazamiento, ataques y defensa en una sola entrega. El primer duelo de Historia ya permite perder y pedir revancha. Queda probar las seis rutas completas, dos jugadores en un teclado y controles táctiles en dispositivos reales. La prueba en Unity sigue pendiente. Para las tareas [3](https://github.com/nulluser4047/flesh_code/issues/3) y [4](https://github.com/nulluser4047/flesh_code/issues/4) falta dibujar y aprobar los cuadros de cada golpe.

@@ -77,3 +77,11 @@ Quise que lo primero que se viera fuera el nombre del juego, solo, en el centro 
 En la selección me gustó la idea de que el personaje recupere el color cuando paso por su retrato. También cambié la música. Neon Silence no me convencía, así que probé una versión más tranquila de la melodía de Break the Code. La llamé Still Pulse. En la 0.8 se puede elegir el modo y confirmar el personaje. El combate queda para otra etapa.
 
 Al probar la 0.8 sentí que el logo desaparecía demasiado rápido. En la 0.8.1 alargué la apertura cuatro segundos. El fundido a negro dura casi cuatro segundos y puedo saltarlo con Enter o un clic.
+
+## 16 de diciembre — La primera pelea en el andén
+
+Hoy pude pasar de la selección de personajes al primer combate en el Andén 03. Elegí la estación de Nara porque ahí empieza su conflicto con los androides. En el fondo pasa el tren que ella quiere tomar. Antes de pelear, cada personaje tiene una frase y algunos rivales se responden.
+
+Reuní los pasos de la pantalla VS al combate en una sola versión, la 0.15. Probé Historia con Nara contra LAR-3. Ganó el androide con 57 de vida. Al pedir la revancha, los dos volvieron a tener 100 y el reloj arrancó en 60 segundos.
+
+Me queda revisar las animaciones. Elías tiene nueve poses de prueba y todavía comparte dibujos entre golpes. Los otros cinco usan su ilustración base con efectos de energía. La ruta de tres duelos es un primer ensayo de Historia.
