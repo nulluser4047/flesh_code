@@ -1,0 +1,30 @@
+# FLESH//CODE
+
+Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antiguos colegas se enfrentan por el destino de los seres humanos y las máquinas.
+
+**[Proyecto](https://github.com/users/nulluser4047/projects/4/views/1) · [Tareas](https://github.com/nulluser4047/flesh_code/issues) · [Plan de producción](PLAN.md) · [Diario](docs/diario.md) · [Diseño](docs/diseno.md) · [Suéltame](docs/historia.md) · [Mundo](docs/mundo.md) · [Personajes](docs/personajes.md) · [Práctica en Unity](docs/unity.md)**
+
+| Nara | LAR-3 | Elías | Cobre | Inés | Bruno |
+|---|---|---|---|---|---|
+|![nara](arte/seleccion/nara-retrato.webp)|![lar-3](arte/seleccion/lar-3-retrato.webp)|![elias](arte/seleccion/elias-retrato.webp)|![cobre](arte/seleccion/cobre-retrato.webp)|![ines](arte/seleccion/ines-retrato.webp)|![bruno](arte/seleccion/bruno-retrato.webp)|
+
+## Cómo probarlo
+
+Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. En la 0.4, activá el sonido y presioná Enter para ir a la selección. La prueba de combate sigue disponible en la 0.2.
+
+## Historial recuperado
+
+| Versión | Qué cambió | Estado |
+|---|---|---|
+| [Cambios](https://github.com/nulluser4047/flesh_code/commit/6c8b252c533c167fe098e10bb3dcee93ff976f0d) · [0.1](versiones/combate_cyberpunk.html) | Primera prueba de combate con figuras provisionales | Referencia |
+| [Cambios](https://github.com/nulluser4047/flesh_code/commit/906062a3f99f2c1dd1813f052d6c5609ae98817f) · [0.2](versiones/FLESH_CODE_Elias_v02.html) | Elías contra la CPU, con [nueve poses y un retrato](arte/pruebas-elias) | Proporciones en revisión |
+| [Cambios](https://github.com/nulluser4047/flesh_code/commit/8b3094bc7fac87a781f2f458699d15c9ed3d5d99) · [0.3](versiones/FLESH_CODE_Inicio_v03.html) | Inicio y selección de seis personajes con [retratos y cuerpos](arte/seleccion) | Sin combate |
+| [Cambios](https://github.com/nulluser4047/flesh_code/commit/ab14d485f9b0ab062cd4371ae33570e0798e7d0c) · [0.4](output/FLESH_CODE_Inicio_v04.html) | Dos temas y efectos de navegación | Falta prueba de escucha |
+
+Reconstruí las cuatro versiones a partir de los archivos conservados. Las fechas de los commits corresponden al archivo de los prototipos. Las pruebas intermedias sin archivo propio quedan descritas en el diario.
+
+## Audio y pruebas
+
+[System Awakening](output/01_System_Awakening.mp3) abre el juego a 96 BPM. [Choose Your Protocol](output/02_Choose_Your_Protocol.mp3) acompaña la selección a 116 BPM.
+
+Desde la raíz, uso `node test_audio.js` para simular la navegación. Para reconstruir el HTML con las pistas existentes uso `python integrate.py`. El generador `compose.py` requiere NumPy, SciPy y FFmpeg. Trabajo en una copia para conservar los originales.

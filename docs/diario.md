@@ -1,0 +1,55 @@
+# FLESH//CODE
+
+Diario de desarrollo • diciembre de 2026
+
+Estoy desarrollando mi primer videojuego de lucha 2D. Voy a registrar las decisiones de diseño, las pruebas y los problemas que surjan en cada sesión. Trabajo con ayuda de ChatGPT y quiero aprender cómo funciona cada parte del juego, no solamente obtener un resultado jugable.
+
+## 14 de diciembre — Diseño del juego
+
+Empecé a definir un juego de lucha en 2D con estética anime y un mundo cyberpunk posapocalíptico. La historia gira en torno a la rebelión de las máquinas, la explotación de seres vivos y la inmortalidad artificial. Me interesa que el conflicto tenga un trasfondo ético y que los personajes no sean solamente luchadores.
+
+Definí que el juego se llamará FLESH//CODE y que tendrá interfaz y diálogos en español e inglés. Organicé los documentos de diseño, historia («Suéltame»), mundo, cronología y personajes en Drive. La idea es construir el juego en Unity, pero antes quiero experimentar con prototipos pequeños para entender sus mecánicas.
+
+## 15–16 de diciembre — Personajes y primeras pruebas
+
+Fui probando distintos diseños para los seis personajes. Decidí mantener los modelos que me gustaron, con una estética claramente de anime. Reemplacé el caballo biomecánico por Cobre, un oso polar, para incorporar también la problemática de las especies amenazadas.
+
+### Los primeros prototipos
+
+v0.1 — Primera prueba de combate en HTML. Sirvió como exploración de la lógica del juego, pero los personajes y la presentación no representaban el diseño que buscaba.
+
+v0.2 — Prueba de combate con Elías. Se incorporaron poses para experimentar con movimiento, ataques, saltos y daño. Los sprites todavía tienen problemas de coherencia entre poses y algunos se deforman. No quiero seguir incorporando animaciones de esa manera: será necesario conservar las proporciones, la ropa y los rasgos del modelo original.
+
+v0.3 — Pantalla de inicio y selección de seis personajes con los retratos y cuerpos definidos. Quise separar esta etapa del combate para trabajar primero la identidad visual y la navegación. La prueba está hecha con HTML, CSS y JavaScript; todavía no es un proyecto funcional de Unity.
+
+## 16 de diciembre — Primera música y sonido
+
+Decidí que la banda sonora será synthwave y retrowave. Quiero un tema propio para cada pantalla y, más adelante, uno para cada personaje.
+
+v0.4 — Se añadieron dos maquetas originales: «System Awakening», para el inicio (96 BPM), y «Choose Your Protocol», para la selección (116 BPM). El juego incluye efectos de sonido al pulsar Enter, recorrer personajes, confirmar y regresar. Las pistas se reproducen en bucle y el sonido se puede activar o silenciar.
+
+Se conservaron los gráficos de la versión anterior. Se verificaron la decodificación de los dos audios, la sintaxis de JavaScript y la lógica de reproducción con una prueba simulada. Todavía queda pendiente escuchar el resultado y probarlo jugando en un navegador real. La música es una maqueta, no la mezcla definitiva.
+
+### Archivos de esta versión
+
+FLESH_CODE_Inicio_v04.html — prototipo autónomo con los recursos integrados.
+
+01_System_Awakening.mp3 — música de inicio.
+
+02_Choose_Your_Protocol.mp3 — música de selección.
+
+### Próximos pasos
+
+• Probar la pantalla de inicio y selección con auriculares y ajustar las dos pistas.
+
+• Corregir los sprites de Elías sin cambiar su diseño.
+
+• Definir cuatro ataques básicos independientes: puño corto, puño largo, patada corta y patada larga.
+
+• Preparar las animaciones de salto, caída, daño y victoria.
+
+• Comenzar las pruebas de combate en Unity una vez validada la interfaz.
+
+### 16 de diciembre — Archivo del juego
+
+Creé el repositorio público [flesh_code](https://github.com/nulluser4047/flesh_code) y el [proyecto de producción](https://github.com/users/nulluser4047/projects/4/views/1). Recuperé las cuatro versiones de navegador y separé los retratos, los cuerpos, las poses de Elías y la música. El [plan](../PLAN.md) reúne siete tareas con prioridades y criterios de cierre. Me queda comprobar la vinculación del tablero con las tareas.
