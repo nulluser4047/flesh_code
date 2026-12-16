@@ -10,7 +10,7 @@ Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antig
 
 ## Cómo probarlo
 
-Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. En la 0.6, activá el sonido y presioná Enter para ir a la selección. La prueba de combate sigue disponible en la 0.2.
+Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. En la 0.7, activá el sonido y presioná Enter para elegir un modo. La prueba de combate sigue disponible en la 0.2.
 
 ## Historial recuperado
 
@@ -22,10 +22,13 @@ Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión 
 | [Cambios](https://github.com/nulluser4047/flesh_code/commit/ab14d485f9b0ab062cd4371ae33570e0798e7d0c) · [0.4](output/FLESH_CODE_Inicio_v04.html) | Dos temas y efectos de navegación | Falta prueba de escucha |
 | [0.5](output/FLESH_CODE_Inicio_v05.html) | Efecto de START y ajuste de la transición musical | Clic y Enter probados en Chrome |
 | [0.6](output/FLESH_CODE_Inicio_v06.html) | Nueva música de inicio y selección | En escucha |
+| [0.7](output/FLESH_CODE_Inicio_v07.html) | Menú de modos y selección local de dos jugadores | Demo hasta la confirmación |
 
 Reconstruí las cuatro primeras versiones a partir de los archivos conservados. Las fechas de los commits corresponden al archivo de los prototipos. Las pruebas intermedias sin archivo propio quedan descritas en el diario.
 
 ## Audio y pruebas
+
+La 0.7 combina [Break the Code](maquetas/Break_the_Code_Band.mp3), [Signal Path](output/Signal_Path.mp3) y [Neon Silence](output/Neon_Silence.mp3). Con los tres MP3 guardados se reconstruye mediante `python menu07.py`. El generador `neon.py` utiliza FluidSynth con TimGM6mb, NumPy, SciPy y FFmpeg.
 
 En la 0.6 uso [After Dark](output/After_Dark.mp3) y [Midnight Circuit](output/Midnight_Circuit.mp3). Para generar las pistas y armar la nueva versión uso `python retro.py`, `python soundtrack06.py` y `node test06.js`.
 

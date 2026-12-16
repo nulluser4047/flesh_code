@@ -65,3 +65,7 @@ La música de la primera prueba no me sonaba a retrowave. En la versión 0.6 cam
 ## 16 de diciembre — Break the Code
 
 Probé una idea de power metal a 172 BPM. Me gustó el aire de videojuego clásico de la [primera maqueta](../maquetas/Break_the_Code.mp3), pero los instrumentos sonaban demasiado MIDI. Para comparar preparé una [segunda mezcla](../maquetas/Break_the_Code_Band.mp3) con guitarras modeladas, vibrato, ataques distintos y batería con variaciones de tiempo e intensidad. Las dos son versiones virtuales. El juego sigue con la música de la 0.6.
+
+## 16 de diciembre — Menú de modos y Neon Silence
+
+En la 0.7 puse Break the Code (Band Mix) en la portada. Después de START suena Signal Path en el menú de modos. Para elegir personaje quería algo más tranquilo y probé Neon Silence a 90 BPM, con guitarra limpia y eco. Probé Historia, Combate local, Contra CPU y Entrenamiento en Chrome. En local puedo elegir dos personajes por turnos y volver atrás con Escape. La demo termina al confirmar. Queda desarrollar las partidas y el relato jugable.
