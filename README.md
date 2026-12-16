@@ -10,7 +10,7 @@ Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antig
 
 ## Cómo probarlo
 
-Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. En la 0.15, activá el sonido y presioná Enter para elegir un modo. La prueba de combate sigue disponible en la 0.2.
+Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. Para la 0.16 conservá la carpeta arte junto a output. Activá el sonido y presioná Enter para elegir un modo. La prueba de combate sigue disponible en la 0.2.
 
 ## Historial recuperado
 
@@ -26,6 +26,7 @@ Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión 
 | [0.8](output/FLESH_CODE_Inicio_v08.html) | Apertura, logotipo propio y Still Pulse | Demo hasta la confirmación |
 | [0.8.1](output/FLESH_CODE_Inicio_v081.html) | Fundido a negro más lento (6,85 s de apertura) | Demo hasta la confirmación |
 | [0.15](output/FLESH_CODE_v015.html) | VS, Andén 03, barras, poses y combate | Cuatro modos de prueba |
+| [0.16](output/FLESH_CODE_v016_repo.html) | [96 sprites](arte/sprites16) para los seis personajes | Primera pasada de animación |
 
 Reconstruí las cuatro primeras versiones a partir de los archivos conservados. Las fechas de los commits corresponden al archivo de los prototipos. Las pruebas intermedias sin archivo propio quedan descritas en el diario.
 

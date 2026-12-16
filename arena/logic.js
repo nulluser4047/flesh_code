@@ -5,7 +5,7 @@ const keys=new Set(),pressed=new Set(),bindings=[
 // reach, startup, active, recovery, damage, knockback
 const moves=[[202,.07,.1,.2,6,22],[266,.17,.12,.32,13,56],[224,.1,.12,.22,8,36],[308,.24,.14,.37,17,86],[580,.28,.18,.45,28,155]];
 let team=[],phase='',timer=60,age=0,clock15=0,hitStop=0,shake=0,sparks=[],result='',route=[],chapter=0,win=-1,prevFrame=0,raf=0,aiDelay=0,decision=[],paused=false;
-function fighter(id,side){return {id,side,x:side?1080:360,y:0,v:0,dir:side?-1:1,hp:100,energy:mode===3?100:0,stun:0,block:0,guard:false,low:false,run:0,action:null,combo:0,chain:0,push:0}}
+function fighter(id,side){return {id,side,x:side?1080:360,y:0,v:0,dir:side?-1:1,hp:100,energy:mode===3?100:0,stun:0,block:0,guard:false,low:false,stride:332,land:0,run:0,action:null,combo:0,chain:0,push:0}}
 function reset(){
  team=team.map((a,i)=>fighter(a.id,i));timer=60;age=clock15=shake=hitStop=aiDelay=0;decision=[];sparks=[];win=-1;result='';keys.clear();pressed.clear()
 }
@@ -24,6 +24,7 @@ function cpu(a,b,dt){
  return decision
 }
 function step(a,b,dt){
+ a.land=Math.max(0,a.land-dt);a.run=0;
  const bot=a.side&&mode!==1, input=bot?(mode===3?[]:cpu(a,b,dt)):bindings[a.side].map((k,i)=>keys.has(k)||pressed.has(k)?i:-1);
  a.stun=Math.max(0,a.stun-dt);a.block=Math.max(0,a.block-dt);
  a.chain-=dt;if(a.chain<=0)a.combo=0;
@@ -38,7 +39,7 @@ function step(a,b,dt){
  if(!a.guard&&!a.block){
  let dx=+input.includes(1)-input.includes(0);
  if(input.includes(2)&&!a.y&&!a.low){a.v=887;fx(210,.09)}
- if(!a.low){a.x+=dx*dt*[405,370,350,315,390,360][a.id];if(dx)a.run+=dt;else a.run=0}
+ if(!a.low){a.x+=dx*dt*[405,370,350,315,390,360][a.id];if(dx){a.run=dx;a.stride=(a.stride+332+dx*a.dir*dt*[405,370,350,315,390,360][a.id])%332}}
  let m=input.includes(9)&&a.energy>=100?4:input.find(k=>k>=4&&k<8);
  if(m!=null){
  let i=input.includes(9)&&a.energy>=100?4:m-4;
@@ -46,7 +47,7 @@ function step(a,b,dt){
  }
  }
  }
- a.v-=2260*dt;a.y=Math.max(0,a.y+a.v*dt);if(!a.y)a.v=0;
+ const airborne=a.y>0;a.v-=2260*dt;a.y=Math.max(0,a.y+a.v*dt);if(!a.y){a.v=0;if(airborne)a.land=.075};
  if(mode===3)a.energy=Math.min(100,a.energy+dt*30)
 }
 function connect(a,b){
@@ -62,7 +63,7 @@ function connect(a,b){
  hitStop=guarded?.025:.05+damage*.0017;shake=guarded?3:5+damage*.33;
  fx(guarded?550:87,.19,true);
  for(let i=0;i<24;i++){let angle=Math.random()*6.28,s=190+Math.random()*680;
- sparks.push({x:b.x-a.dir*57,y:floor-b.y-(b.low||z.i===2?92:190),vx:Math.cos(angle)*s,vy:Math.sin(angle)*s,life:.14+Math.random()*.21,c:guarded?'#aeeaff':i%2?paper:'#ff631a'})}
+ sparks.push({x:b.x-a.dir*57,y:floor-b.y-(b.low?109:z.i===2?119:z.i===3?278:z.i===0?248:209),vx:Math.cos(angle)*s,vy:Math.sin(angle)*s,life:.14+Math.random()*.21,c:guarded?'#aeeaff':i%2?paper:'#ff631a'})}
 }
 function tick(dt){
  if(paused)return;

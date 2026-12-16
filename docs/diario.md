@@ -85,3 +85,9 @@ Hoy pude pasar de la selección de personajes al primer combate en el Andén 03.
 Reuní los pasos de la pantalla VS al combate en una sola versión, la 0.15. Probé Historia con Nara contra LAR-3. Ganó el androide con 57 de vida. Al pedir la revancha, los dos volvieron a tener 100 y el reloj arrancó en 60 segundos.
 
 Me queda revisar las animaciones. Elías tiene nueve poses de prueba y todavía comparte dibujos entre golpes. Los otros cinco usan su ilustración base con efectos de energía. La ruta de tres duelos es un primer ensayo de Historia.
+
+## 16 de diciembre — Los seis luchadores ya tienen sprites
+
+Al jugar la 0.15 me dio risa ver cómo se deslizaban por el andén. Parecían de cartón. En la 0.16 incorporé 96 dibujos, 16 por personaje. Ahora la piña corta, la piña larga y las dos patadas tienen poses distintas. El paso cambia según la distancia que recorre cada luchador.
+
+Probé a Nara contra Elías en Entrenamiento. Al ver la patada alta noté que las chispas aparecían demasiado abajo y corregí su altura. Todavía quiero darle más movimiento a la guardia en reposo y dibujar una secuencia especial para cada uno.

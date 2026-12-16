@@ -37,3 +37,7 @@ Anoto qué cambié, por qué, qué probé y qué queda pendiente en el diario. C
 ## 0.15 · Prueba en navegador
 
 Integré el versus, Andén 03, vida y energía, las poses de Elías, desplazamiento, ataques y defensa en una sola entrega. El primer duelo de Historia ya permite perder y pedir revancha. Queda probar las seis rutas completas, dos jugadores en un teclado y controles táctiles en dispositivos reales. La prueba en Unity sigue pendiente. Para las tareas [3](https://github.com/nulluser4047/flesh_code/issues/3) y [4](https://github.com/nulluser4047/flesh_code/issues/4) falta dibujar y aprobar los cuadros de cada golpe.
+
+## 0.16 · Animación de los seis personajes
+
+Preparé las cuatro poses de ataque para cada personaje y un ciclo de cuatro pasos. Faltan cuadros de anticipación y recuperación, respiración en reposo y especiales propios. También queda revisar la continuidad de caras, ropa y apoyos en movimiento.
