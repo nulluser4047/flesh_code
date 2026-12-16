@@ -69,3 +69,9 @@ Probé una idea de power metal a 172 BPM. Me gustó el aire de videojuego clási
 ## 16 de diciembre — Menú de modos y Neon Silence
 
 En la 0.7 puse Break the Code (Band Mix) en la portada. Después de START suena Signal Path en el menú de modos. Para elegir personaje quería algo más tranquilo y probé Neon Silence a 90 BPM, con guitarra limpia y eco. Probé Historia, Combate local, Contra CPU y Entrenamiento en Chrome. En local puedo elegir dos personajes por turnos y volver atrás con Escape. La demo termina al confirmar. Queda desarrollar las partidas y el relato jugable.
+
+## 16 de diciembre — Una identidad propia
+
+Quise que lo primero que se viera fuera el nombre del juego, solo, en el centro de la pantalla negra. Dibujé las letras con cortes diagonales y repetí las dos barras rojas del logo en el menú. Para la portada elegí las miradas de Nara y Elías enfrentadas, con una trama de puntos como la de un manga impreso.
+
+En la selección me gustó la idea de que el personaje recupere el color cuando paso por su retrato. También cambié la música. Neon Silence no me convencía, así que probé una versión más tranquila de la melodía de Break the Code. La llamé Still Pulse. En la 0.8 se puede elegir el modo y confirmar el personaje. El combate queda para otra etapa.
