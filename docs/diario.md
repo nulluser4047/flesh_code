@@ -57,3 +57,7 @@ Creé el repositorio público [flesh_code](https://github.com/nulluser4047/flesh
 ## 16 de diciembre de 2026 — Sonido de inicio
 
 v0.5 — Refuerzo de START con golpe grave, cinco notas ascendentes y eco. La música de selección entra gradualmente. Probé el cambio de pantalla con clic y Enter en Chrome y el regreso con Escape. Queda pendiente evaluar de oído el volumen del efecto.
+
+## 16 de diciembre de 2026 — Segunda propuesta musical
+
+La música de la primera prueba no me sonaba a retrowave. En la versión 0.6 cambié las dos pistas. After Dark (102 BPM) presenta la melodía desde el arranque. Midnight Circuit (120 BPM) acompaña la selección. Las dos tienen 24 compases, bajo en octavas, caja con reverberación cortada y sintetizadores estéreo. Conservé el efecto de START. Quiero escuchar la transición y decidir si esta dirección funciona para el juego.
