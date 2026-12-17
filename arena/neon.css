@@ -1,0 +1,47 @@
+:root{--white:#f4f6ff;--cyan:#05f2db;--pink:#ff48da;--accent:#af88ff!important;--bg:#080620}
+body,#game,#titleScreen,#menuScreen,#selectScreen{background:#080620;color:var(--white)}
+#game{--laser:#05f2db;--glow:#982eff}
+body.p2 #game{--laser:#ff54ce}
+#titleScreen,#menuScreen,#selectScreen{isolation:isolate}
+#game .screen:before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(98deg,#06051fe8,#12073494 62%,#080426c9),var(--city) center/cover;z-index:-1}
+#game #titleScreen:before{background:linear-gradient(#08052544 42%,#130731df 67%,#0e052ea6),var(--city) bottom center/cover}
+#game .titleart{background:linear-gradient(#05f2db,#fdf5ff 58%,#ab41ff);bottom:36%;clip-path:none;mask-image:linear-gradient(black 69%,transparent)}
+#game .titleart:after{background:linear-gradient(0deg,#180446aa,transparent 48%,#08062744),linear-gradient(110deg,#5415d047,transparent 46%,#2a19e422);mix-blend-mode:screen}
+#game .slice{background:#100225}
+#game .slice img,#modeImage{filter:saturate(1.1) contrast(1.08) hue-rotate(-34deg)}
+#game .slice:nth-child(2) img{filter:saturate(1.16) hue-rotate(-15deg)}
+#game .slice:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,#34178b88,transparent 48%,#ac1aff94);mix-blend-mode:screen}
+#game .slice:nth-child(2):after{background:linear-gradient(100deg,#7424ffa1,transparent 42%,#02537399)}
+#game .logo,#opening div,.mark{color:#f7fbff;filter:drop-shadow(0 3px 0 #401990) drop-shadow(0 0 16px #902aff96) drop-shadow(0 4px 5px #080021)}
+.slashes{fill:url(#twin17)}
+#game .logo svg path:not(.slashes),#opening svg path:not(.slashes){fill:url(#ice17)}
+#game .sub{color:#efdeff;text-shadow:0 0 12px #a443ff,0 1px 4px #020018}
+#game .mini,#game .secondary,#arena15 button{background:#0c0929dc;border:1px solid #a78ff494;color:#e1deff;backdrop-filter:blur(9px)}
+#game .sound[aria-pressed=true],#game .led,#game #modeLabel,#game .role{color:#75ff9d}
+#game .mini:hover,#game .secondary:hover,#arena15 button:hover{border-color:#05f2db;color:#05f2db}
+#game .start,#game .primary,#arena15 #go15{background:linear-gradient(105deg,#6723dc,#9d39ff 58%,#6410c8);color:white;border-block:2px solid #d795ff;box-shadow:inset 0 0 24px #f205cb68;filter:drop-shadow(0 0 12px #933bffbd);text-shadow:0 1px 4px #3b0966}
+#game .start{clip-path:polygon(8% 0,100% 0,100% 68%,92% 100%,0 100%,0 32%);padding-inline:clamp(42px,5vw,90px)}
+#game .key{color:#8bffef;border-color:#05f2db}
+#game .start:hover,#game .primary:hover{background:#05f2db;color:#090621;text-shadow:none}
+#game .start:hover .key{color:#080624;border-color:#080624}
+#game #audioHint,#game #modeInfo,#game .stageinfo p{color:#dbd7ff;text-shadow:0 2px 4px #080628}
+#game .topbar,#game .footer{color:#cecaff;border-color:#a881ff57;background:#070622ab}
+#game #titleScreen .topbar{background:none}
+#game .modecopy h1,#game .sectionhead h1,#game .stageinfo h2{font-style:italic;color:white;text-shadow:0 0 18px #932dff91;letter-spacing:.015em}
+#game .pick{background:linear-gradient(90deg,#190e45ef,#180a3eb3);color:#dad7ff;border-bottom:1px solid #8d72ff66}
+#game .pick[aria-pressed=true]{color:white;background:linear-gradient(100deg,#05f2db 1%,#6a31f5 1.2%,#932de7 62%,#5810a3);border-color:#ae9eff}
+#game .pick[aria-pressed=true]:after{background:#a1fff0;box-shadow:9px 0 #05f2db}
+#game .stage{background:radial-gradient(ellipse at 50% 48%,#993bffb3,#1b0946b8 64%,#0a0933ed),var(--city) center/cover;box-shadow:inset 0 0 0 1px #a165ff8a;clip-path:polygon(0 5%,6% 0,100% 0,100% 95%,94% 100%,0 100%)}
+#game .stage .ghost{opacity:.16;mix-blend-mode:luminosity}
+#game #art{filter:drop-shadow(0 0 10px #a685ff) drop-shadow(0 0 30px #6c1abb)}
+#game .stagehead b{background:#100727dd;color:var(--laser);border-left:3px solid currentColor}
+#game .stageinfo{background:linear-gradient(transparent,#090525e8 73%)}
+#game .fighter{background:#201147;border:1px solid #7666be}
+#game .fighter img{filter:grayscale(.67) contrast(1.1);mix-blend-mode:luminosity}
+#game .fighter.selected img,#game .fighter:hover img{filter:none;mix-blend-mode:normal}
+#game .fighter.selected{border-color:var(--laser);box-shadow:0 0 0 2px var(--laser),0 0 20px #6f4cff}
+#game .fighter.selected:before{background:var(--laser);color:#080628}
+#game .fighter:after{background:linear-gradient(transparent 44%,#070224f5)}
+#game .fighter span{color:#f4f6ff}
+#arena15{background:#060417;color:#efeaff}#sheet15{background:radial-gradient(#280c58cf,#050319f5);backdrop-filter:blur(5px)}#sheet15 h2{color:white;text-shadow:0 0 18px #943bff}
+#info15{color:#d7d5ff}

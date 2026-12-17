@@ -91,3 +91,9 @@ Me queda revisar las animaciones. Elías tiene nueve poses de prueba y todavía 
 Al jugar la 0.15 me dio risa ver cómo se deslizaban por el andén. Parecían de cartón. En la 0.16 incorporé 96 dibujos, 16 por personaje. Ahora la piña corta, la piña larga y las dos patadas tienen poses distintas. El paso cambia según la distancia que recorre cada luchador.
 
 Probé a Nara contra Elías en Entrenamiento. Al ver la patada alta noté que las chispas aparecían demasiado abajo y corregí su altura. Todavía quiero darle más movimiento a la guardia en reposo y dibujar una secuencia especial para cada uno.
+
+## 17 de diciembre de 2026 — El Andén 03 de noche
+
+De la portada me gustaba cómo se miraban Nara y Elías. Quise conservar eso y cambiar la luz de todo el juego. Para la versión 0.17 tomé como referencia dos fotos de calles con carteles de neón. El violeta domina el andén y se refleja en el piso mojado. Usé celeste y rosa para distinguir a los jugadores desde la selección hasta el combate, y verde para avisar que el especial está listo. Dejé la música anterior mientras elijo las pistas definitivas.
+
+En las patadas me molestaba que la pierna quedara tan rígida. Trabajé la flexión de la rodilla antes del golpe y la vuelta a la guardia. Sumé una patada corta agachada y una barrida para cada personaje. También agregué el doble salto. Puedo elegir cuándo dar el segundo impulso mientras estoy en el aire.

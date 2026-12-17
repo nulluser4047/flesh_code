@@ -1,13 +1,13 @@
-#arena15{position:fixed;inset:0;background:#080708;z-index:3000;display:flex;flex-direction:column;align-items:center;justify-content:center;touch-action:none;user-select:none;color:#fff1d9;font:700 clamp(12px,1.25vw,21px) Barlow,sans-serif}
+#arena15{position:fixed;inset:0;background:#060417;z-index:3000;display:flex;flex-direction:column;align-items:center;justify-content:center;touch-action:none;user-select:none;color:#efeaff;font:700 clamp(12px,1.25vw,21px) Barlow,sans-serif}
 #arena15 [hidden],#arena15[hidden]{display:none!important}
 #ring15{position:relative;width:min(100vw,calc((100dvh - 44px)*1.77777));aspect-ratio:16/9;container-type:inline-size;overflow:hidden}
 #field15{width:100%;height:100%;position:absolute;inset:0;display:block}
-#arena15 button{background:#100f10e8;border:1px solid #fff1d966;font:inherit;text-transform:uppercase;padding:.35em .8em;letter-spacing:.05em;color:inherit;cursor:pointer;touch-action:none}
-#arena15 button:hover,#arena15 button:active,#arena15 #go15{background:#ff4124;color:#090807}
+#arena15 button{background:#0c0929e8;border:1px solid #efeaff66;font:inherit;text-transform:uppercase;padding:.35em .8em;letter-spacing:.05em;color:inherit;cursor:pointer;touch-action:none}
+#arena15 button:hover,#arena15 button:active,#arena15 #go15{background:#05f2db;color:#070521}
 #tools15,#skip15{position:absolute;bottom:1.6%;left:2%;display:flex;gap:5px;font-size:max(11px,1.15cqw)}
 #skip15{right:2%;left:auto}
-#sheet15{position:absolute;inset:0;background:#070608dc;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4cqw;text-align:center;font-size:max(11px,1.6cqw)}
-#sheet15 h2{font:italic 700 6cqw/1 Barlow,sans-serif;margin:0;color:#fff1d9;text-transform:uppercase}
+#sheet15{position:absolute;inset:0;background:#11052adc;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4cqw;text-align:center;font-size:max(11px,1.6cqw)}
+#sheet15 h2{font:italic 700 6cqw/1 Barlow,sans-serif;margin:0;color:#efeaff;text-transform:uppercase}
 #guide15{white-space:pre-line;line-height:1.45}#info15{height:44px;display:grid;align-items:center;text-align:center;white-space:pre-line;line-height:1.18}
 #pad15{display:none}
 @media(pointer:coarse),(max-width:760px){

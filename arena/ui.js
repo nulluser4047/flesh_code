@@ -27,8 +27,8 @@ function fx(f,d,noise=false){
  if(noise){let n=ac.createBufferSource(),b=ac.createBuffer(1,Math.ceil(ac.sampleRate*d),ac.sampleRate);let arr=b.getChannelData(0);for(let i=0;i<arr.length;i++)arr[i]=Math.random()-.5;n.buffer=b;n.connect(v);n.start()}
 }
 function hints(){
- const one=tr('J1  A D mover · W salto · S agachar · J K puños · U I patadas · L guardia · O especial','P1  A D move · W jump · S crouch · J K punch · U I kick · L guard · O special');
- const two=tr('J2  ← → mover · ↑ salto · ↓ agachar · 1 2 puños · 4 5 patadas · 3 guardia · 6 especial','P2  ← → move · ↑ jump · ↓ crouch · 1 2 punch · 4 5 kick · 3 guard · 6 special');
+ const one=tr('J1  A D mover · W ×2 doble salto · S agachar · J K puños · U I patadas · L guardia · O especial','P1  A D move · W ×2 double jump · S crouch · J K punch · U I kick · L guard · O special');
+ const two=tr('J2  ← → mover · ↑ ×2 doble salto · ↓ agachar · 1 2 puños · 4 5 patadas · 3 guardia · 6 especial','P2  ← → move · ↑ ×2 double jump · ↓ crouch · 1 2 punch · 4 5 kick · 3 guard · 6 special');
  return one+(mode===1?'\n'+two:'')
 }
 function updateSound(){ $('mute15').textContent=sound?'♪ ON':'♪ OFF' }
@@ -73,7 +73,7 @@ function summary(){
 }
 function pause15(){
  if(paused||!['live','ready'].includes(phase))return;
- cancelAnimationFrame(raf);panel(tr('Pausa','Paused'),hints()+'\n'+tr('El especial se activa con la barra inferior llena.','Use your special when the lower gauge is full.'),tr('Continuar','Resume'),()=>{})
+ cancelAnimationFrame(raf);panel(tr('Pausa','Paused'),hints()+'\n'+tr('Agáchate y pulsa una patada para atacar bajo. El especial requiere la barra inferior llena.','Crouch and kick to attack low. Specials require a full gauge.'),tr('Continuar','Resume'),()=>{})
 }
 $('go15').onclick=()=>action15();$('return15').onclick=$('leave15').onclick=leave;
 $('pause15').onclick=pause15;skip.firstElementChild.onclick=fight;

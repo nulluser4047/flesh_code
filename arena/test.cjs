@@ -40,3 +40,22 @@ for(let [name,frames] of Object.entries(atlas16)){
 }
 console.log('96 sprites OK')
 `)
+
+const kickAtlas=require('../arte/patadas/atlas.json');
+mode=1;
+eval(fs.readFileSync('arena/logic.js','utf8')+fs.readFileSync('arena/kicks.js','utf8')+`
+function run(n){while(n--)tick(1/120)}
+for(let side of [0,1]){
+ const [,,jump,down,,,short,long]=bindings[side];
+ for(const [k,m] of [[short,5],[long,6]]){
+ team=[fighter(0,0),fighter(2,1)];reset();phase='live';team[0].x=410;team[1].x=550;
+ keys.add(down);pressed.add(k);run(2);assert.equal(team[side].action.i,m);
+ run(44);assert.equal(team[1-side].hp,100-moves[m][4]);
+ }
+ reset();phase='live';const a=team[side];keys.add(jump);pressed.add(jump);run(26);assert.equal(a.jumps,1);
+ pressed.add(jump);run(15);assert.equal(a.jumps,2);let v=a.v;pressed.add(jump);run(1);assert(a.v<v);run(22);assert(a.y>220);run(130);assert.equal(a.jumps,0);assert.equal(a.y,0)
+}
+assert.equal(Object.keys(kickAtlas).length,8);
+for(const [name,arr] of Object.entries(kickAtlas)){assert.equal(arr.length,9);for(const [x,y,w,h,p] of arr){let b=name.startsWith("baja");assert(x>=0&&y>=0&&x+w<=(b?1536:1254)&&y+h<=(b?1024:1254)&&p>0&&p<w)}}
+console.log('OK 72 frames, double jump and low attacks')
+`)
