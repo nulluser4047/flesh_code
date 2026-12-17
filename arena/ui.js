@@ -37,7 +37,7 @@ function updateSound(){ $('mute15').textContent=sound?'♪ ON':'♪ OFF' }
 const naraStory=()=>mode===0&&team[0]?.id===0;
 const scriptNara=[
 [
-['Narrador','La lluvia llevaba tres días cayendo. En su apartamento, Nara despertó con un dolor que no pertenecía a ninguna parte de su cuerpo.','Rain had fallen for three days. In her apartment, Nara woke with a pain that belonged to no part of her body.'],
+['Narrador','Capítulo I — Último tren. La lluvia llevaba tres días cayendo. En su apartamento, Nara despertó con un dolor que no pertenecía a ninguna parte de su cuerpo.','Chapter I — Last train. Rain had fallen for three days. In her apartment, Nara woke with a pain that belonged to no part of her body.'],
 ['Nara','No solicité ninguna actualización.','I never requested an update.'],
 ['???','Nara. No permitas que reinicien tus implantes. Andén 03. Último tren.','Nara. Do not let them reset your implants. Platform 03. Last train.'],
 ['Nara','Genial. Ahora también escucho voces.','Great. Now I hear voices too.'],
@@ -71,19 +71,19 @@ const afterNara=[
 let storyIndex=0;
 function narrative(rows,done){
  const overlay=document.createElement('div');overlay.id='naraNovel';overlay.style.cssText='position:absolute;inset:0;z-index:30;background:linear-gradient(0deg,#100622 0%,#100622e8 28%,#10062222 75%),var(--city) center/cover;color:#f4eaff;display:flex;flex-direction:column;justify-content:flex-end;padding:4%;box-sizing:border-box;gap:12px';
- const art=document.createElement('img');art.style.cssText='position:absolute;right:5%;top:4%;height:64%;max-width:70%;object-fit:contain;filter:drop-shadow(0 0 22px #a94aff);pointer-events:none';overlay.append(art);
- const box=document.createElement('div');box.style.cssText='position:relative;background:#140b2aee;border-left:4px solid #a96aff;padding:20px;min-height:100px;white-space:normal';const name=document.createElement('strong'),line=document.createElement('p');name.style.color='#05f2db';box.append(name,line);overlay.append(box);
+ const art=document.createElement('img');art.style.cssText='position:absolute;right:5%;top:4%;height:52%;max-width:70%;object-fit:contain;filter:drop-shadow(0 0 22px #a94aff);pointer-events:none';overlay.append(art);
+ const box=document.createElement('div');box.style.cssText='position:relative;background:#140b2aee;border-left:4px solid #a96aff;padding:clamp(8px,2vw,20px);min-height:70px;max-height:43%;overflow:auto;white-space:normal;font-size:clamp(12px,2.1vw,22px)';const name=document.createElement('strong'),line=document.createElement('p');name.style.color='#05f2db';box.append(name,line);overlay.append(box);
  const nav=document.createElement('div');nav.style.cssText='display:flex;gap:12px;justify-content:flex-end';const back=document.createElement('button'),next=document.createElement('button'),exit=document.createElement('button');back.textContent=tr('Atrás','Back');next.textContent=tr('Continuar ↵','Continue ↵');exit.textContent=tr('Salir','Exit');nav.append(exit,back,next);overlay.append(nav);$('ring15').append(overlay);
- storyIndex=0;paused=true;keys.clear();pressed.clear();phase='novel';skip.hidden=true;sheet.hidden=true;
- const draw=()=>{let [who,sp,en]=rows[storyIndex];name.textContent=who;line.textContent=es()?sp:en;let id={'Nara':0,'LAR-3':1,'Elías':2,'Bruno':5}[who];art.hidden=id===undefined;if(id!==undefined)art.src=faces[id].src;back.disabled=storyIndex===0;next.textContent=(storyIndex+1)+' / '+rows.length+' · '+tr('Continuar ↵','Continue ↵')};
- const advance=()=>{if(++storyIndex<rows.length){draw();return}overlay.remove();paused=false;done();prevFrame=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop15)};
+ storyIndex=0;document.activeElement?.blur();paused=true;keys.clear();pressed.clear();phase='novel';skip.hidden=true;sheet.hidden=true;
+ const draw=()=>{let [who,sp,en]=rows[storyIndex];name.textContent=who==='Narrador'?tr('Narrador','Narrator'):who;line.textContent=es()?sp:en;let id={'Nara':0,'LAR-3':1,'Elías':2,'Bruno':5}[who];art.hidden=id===undefined;if(id!==undefined)art.src=faces[id].src;back.disabled=storyIndex===0;next.textContent=(storyIndex+1)+' / '+rows.length+' · '+tr('Continuar ↵','Continue ↵')};
+ const advance=()=>{if(!overlay.isConnected)return;if(++storyIndex<rows.length){draw();return}overlay.remove();paused=false;done();prevFrame=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop15)};
  next.onclick=advance;back.onclick=()=>{if(storyIndex>0){storyIndex--;draw()}};exit.onclick=()=>{overlay.remove();leave()};overlay.storyAdvance=advance;draw();
 }
 
 function present(){
  reset();paused=false;screen=phase='vs';sheet.hidden=true;skip.hidden=false;$('pause15').hidden=true;
  lines15=dialogue(...team.map(a=>a.id));
- if(naraStory()){narrative(scriptNara[chapter],fight);return}
+ if(naraStory()){++playRequest;playing=null;fadeTo(null);riff15.pause();$('info15').textContent=tr('HISTORIA DE NARA // CAPÍTULO ','NARA STORY // CHAPTER ')+(chapter+1)+' / 3';updateSound();narrative(scriptNara[chapter],fight);return}
  $('info15').textContent=mode===0?tr('HISTORIA   //   DUELO ','STORY   //   DUEL ')+(chapter+1)+' / 3':modes[mode][es()?1:2].toUpperCase();
  $('leave15').textContent=tr('Volver','Back');skip.firstElementChild.textContent=tr('Saltar  ↵','Skip  ↵');
  ++playRequest;playing=null;fadeTo(null);updateSound();riff15.pause();riff15.currentTime=0;
@@ -104,7 +104,7 @@ function loop15(now){
  render15();if(!root15.hidden&&!paused)raf=requestAnimationFrame(loop15)
 }
 function leave(){
- cancelAnimationFrame(raf);riff15.pause();keys.clear();pressed.clear();paused=false;phase='';root15.hidden=true;gameRoot.inert=false;index=team[0].id;show('select')
+ $('naraNovel')?.remove();cancelAnimationFrame(raf);riff15.pause();keys.clear();pressed.clear();paused=false;phase='';root15.hidden=true;gameRoot.inert=false;index=team[0].id;show('select')
 }
 function panel(title,desc,go,fn){
  paused=true;keys.clear();pressed.clear();sheet.hidden=false;
@@ -112,7 +112,7 @@ function panel(title,desc,go,fn){
  action15=()=>{sheet.hidden=true;paused=false;fn();prevFrame=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop15)}
 }
 function summary(){
- if(naraStory()){const victory=win===0; narrative(victory?afterNara[chapter]:[['Nara','No puedo rendirme ahora. Tengo que volver a intentarlo.','I cannot give up now. I have to try again.']],()=>{if(!victory){fight();return}if(chapter<2){team[1]=fighter(route[++chapter],1);present()}else{panel(tr('Continuará','To be continued'),tr('Fin de la primera parte','End of part one'),tr('Volver','Return'),leave)}});return}
+ if(naraStory()){const victory=win===0; narrative(victory?afterNara[chapter]:[['Nara','No puedo rendirme ahora. Tengo que volver a intentarlo.','I cannot give up now. I have to try again.']],()=>{if(!victory){fight();return}if(chapter<2){team[1]=fighter(route[++chapter],1);present()}else{phase='end';panel(tr('Continuará','To be continued'),tr('Fin de la primera parte','End of part one'),tr('Volver','Return'),leave)}});return}
  const story=mode===0&&win===0,more=story&&chapter<2;
  let title=win<0?tr('Empate','Draw'):mode===3?tr('Fin de práctica','Practice over'):tr('Gana ','Winner · ')+chars[team[win].id].name+(mode===1?' · P'+(win+1):'');
  let end=tr('El tren parte. La reja queda abierta.','The train leaves. The gate stays open.');
@@ -134,7 +134,7 @@ function key15(e){
  let k=e.code.replace(/^Numpad([1-6])$/,'Digit$1');
  if(!keys.has(k))pressed.add(k);keys.add(k);
  if(e.repeat)return;
- if(phase==='novel'){const n=$('naraNovel');if(k==='Enter')n?.storyAdvance();if(k==='Escape'){n?.remove();leave()}return}
+ if(phase==='novel'){const n=$('naraNovel');if(k==='Enter'){if(n?.contains(e.target)&&e.target.tagName==='BUTTON')e.target.click();else n?.storyAdvance()}if(k==='Escape'){n?.remove();leave()}return}
  if(k==='Escape'){if(paused||phase==='vs'||phase==='end')leave();else pause15();return}
  if(paused){if(k==='Enter'||k==='KeyP')action15();return}
  if(phase==='vs'&&k==='Enter')fight();else if(k==='KeyP')pause15()
