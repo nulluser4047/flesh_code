@@ -10,6 +10,8 @@ Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antig
 
 ## Cómo probarlo
 
+**Versión 0.23 — Historia y especiales:** [Jugar en el navegador](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v023_repo.html) · [HTML](output/FLESH_CODE_v023_repo.html). 15 luchadores, 45 retratos expresivos, 12 fondos nuevos, 15 especiales y campañas bilingües. Elías se desbloquea al completar una campaña. Las nueve incorporaciones utilizan atlas iniciales de 16 poses; falta pulir animaciones y balance.
+
 **Versión 0.18 — Historia de Nara:** [archivo HTML](output/FLESH_CODE_v018_repo.html). Descargá el archivo y abrilo en el navegador con conexión a internet; carga los recursos del repositorio sin necesidad de descargar todo el ZIP.
 
 Descargá el repositorio como ZIP, descomprimilo y abrí el HTML de la versión elegida en el navegador. Para la 0.16 y la 0.17 conservá la carpeta arte junto a output. Activá el sonido y presioná Enter para elegir un modo. La prueba de combate sigue disponible en la 0.2.
@@ -64,3 +66,4 @@ En Historia hay tres duelos por personaje. En Contra CPU el rival se sortea y en
 P abre la pausa. Enter permite saltar la presentación o confirmar la revancha. Esc desde la pausa vuelve a la selección.
 
 Desde la raíz ejecuto `python arena/build.py` para armar la versión autónoma y `node arena/test.cjs` para probar los movimientos y los resultados. El acorde ya está en el repositorio. Para volver a generarlo uso `python arena/chord.py` con las dependencias de Still Pulse.
+
