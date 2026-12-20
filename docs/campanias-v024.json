@@ -1,0 +1,6047 @@
+{
+  "0": [
+    {
+      "titles": [
+        "Último tren",
+        "Last train"
+      ],
+      "loc": "Andén 03",
+      "Escena ES": [
+        "Narrador",
+        "Nara llega a la reja cerrada."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Nara reaches the locked gate."
+      ],
+      "Antes ES": [
+        "Nara",
+        "Tengo un tren que alcanzar."
+      ],
+      "Before EN": [
+        "Nara",
+        "I have a train to catch."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Protocolo de inmovilización activado."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Immobilization protocol activated."
+      ],
+      "op": 1,
+      "Victoria ES": [
+        "Nara",
+        "Abre la puerta y guarda una copia de esa orden."
+      ],
+      "Victory EN": [
+        "Nara",
+        "Open the gate and keep a copy of that order."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No voy a rendirme ahora."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I won't give up now."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 9,
+      "loc": "Hangar",
+      "titles": [
+        "Encuentro con K-09",
+        "Encounter with K-09"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nara",
+        "Esa orden de la estación salió de tu red. Necesito el registro."
+      ],
+      "Before EN": [
+        "Nara",
+        "That station order came from your network. I need the log."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Acceso al registro restringido. Inicie el protocolo de defensa."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Log access restricted. Initiate defensive protocol."
+      ],
+      "Victoria ES": [
+        "Nara",
+        "La orden apunta al refugio. Voy a averiguar quién más está conectado."
+      ],
+      "Victory EN": [
+        "Nara",
+        "The order points to the shelter. I'll find out who else is connected."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nara",
+        "Busco a la persona que me avisó. No quiero llevarles peligro."
+      ],
+      "Before EN": [
+        "Nara",
+        "I'm looking for whoever warned me. I don't want to bring danger here."
+      ],
+      "Rival ES": [
+        "Vera",
+        "Primero demuéstrame que puedes proteger a mi gente sin obedecer esa señal."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "First prove you can protect my people without obeying that signal."
+      ],
+      "Victoria ES": [
+        "Nara",
+        "Vera me deja pasar: hay una antena en la azotea que registra todas las llamadas."
+      ],
+      "Victory EN": [
+        "Nara",
+        "Vera lets me pass: a rooftop antenna records every call."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 12,
+      "loc": "Azoteas",
+      "titles": [
+        "Encuentro con Sable",
+        "Encounter with Sable"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nara",
+        "Necesito saber de dónde salió esa voz, no quedarme con tu antena."
+      ],
+      "Before EN": [
+        "Nara",
+        "I need to trace that voice, not take your antenna."
+      ],
+      "Rival ES": [
+        "Sable",
+        "Si la guardia te sigue, me descubren. Veamos si puedes despistarla."
+      ],
+      "Opponent EN": [
+        "Sable",
+        "If the guards follow you, they'll find me. Let's see if you can shake them."
+      ],
+      "Victoria ES": [
+        "Nara",
+        "Sable abre el camino al mercado. Alguien allí está esperando."
+      ],
+      "Victory EN": [
+        "Nara",
+        "Sable opens the way to the market. Someone there is waiting."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "Carne y metal",
+        "Flesh and metal"
+      ],
+      "loc": "Mercado subterráneo",
+      "Escena ES": [
+        "Narrador",
+        "Nyx y Echo conducen a Nara al mecánico; Bruno prueba su defensa."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Nyx and Echo lead Nara to the mechanic; Bruno tests her defense."
+      ],
+      "Antes ES": [
+        "Nara",
+        "¿Una prueba? No me hagas perder el tiempo."
+      ],
+      "Before EN": [
+        "Nara",
+        "A test? Don't waste my time."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Si vas a cruzar el puerto, necesito saber que puedes defenderte."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "If you're crossing the port, I need to know you can defend yourself."
+      ],
+      "op": 5,
+      "Victoria ES": [
+        "Nara",
+        "Ahora dime cómo llegar al laboratorio."
+      ],
+      "Victory EN": [
+        "Nara",
+        "Now tell me how to reach the lab."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No voy a rendirme ahora."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I won't give up now."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 6,
+      "loc": "Centro de datos",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nara",
+        "Bruno me dijo que conoces esta señal. Enséñame el archivo original."
+      ],
+      "Before EN": [
+        "Nara",
+        "Bruno said you know this signal. Show me the original file."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "No hasta que sepa que tus implantes no pueden copiar mis claves."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "Not until I know your implants can't copy my keys."
+      ],
+      "Victoria ES": [
+        "Nara",
+        "Nyx desconecta el enlace remoto y encuentra un expediente clínico."
+      ],
+      "Victory EN": [
+        "Nara",
+        "Nyx disconnects the remote link and finds a clinical record."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 7,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nara",
+        "¿Por qué aparece el nombre de mi madre en este expediente?"
+      ],
+      "Before EN": [
+        "Nara",
+        "Why is my mother's name in this file?"
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "No puedes entrar en una sala de pacientes sin demostrar que controlas tu cuerpo."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "You can't enter a ward without proving you control your body."
+      ],
+      "Victoria ES": [
+        "Nara",
+        "Voss me entrega una copia autorizada. El taller tiene la respuesta."
+      ],
+      "Victory EN": [
+        "Nara",
+        "Voss gives me an authorized copy. The workshop holds the answer."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 13,
+      "loc": "Puente elevado",
+      "titles": [
+        "Encuentro con Astra",
+        "Encounter with Astra"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nara",
+        "Tengo que cruzar antes de las seis. Mi madre está allí."
+      ],
+      "Before EN": [
+        "Nara",
+        "I have to cross before six. My mother is there."
+      ],
+      "Rival ES": [
+        "Astra",
+        "El corredor está bajo vigilancia. Prueba conmigo que puedes moverte sin activar las balizas."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "The corridor is monitored. Show me you can move without triggering the beacons."
+      ],
+      "Victoria ES": [
+        "Nara",
+        "Astra apaga las balizas. Ya veo el taller."
+      ],
+      "Victory EN": [
+        "Nara",
+        "Astra switches off the beacons. I can see the workshop now."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "Memoria residual",
+        "Residual memory"
+      ],
+      "loc": "Hospital / taller",
+      "Escena ES": [
+        "Narrador",
+        "Nara llega con Bruno antes de las seis; la transmisión está por empezar."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Nara arrives with Bruno before six; the broadcast is about to begin."
+      ],
+      "Antes ES": [
+        "Nara",
+        "¿Quién te dio derecho a decidir por mi madre?"
+      ],
+      "Before EN": [
+        "Nara",
+        "Who gave you the right to decide for my mother?"
+      ],
+      "Rival ES": [
+        "Elías",
+        "Puedo concederle el descanso que necesita."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "I can grant her the rest she needs."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Nara",
+        "No necesitamos tu permiso. Suéltanos."
+      ],
+      "Victory EN": [
+        "Nara",
+        "We don't need your permission. Let us go."
+      ],
+      "Derrota ES": [
+        "Nara",
+        "No voy a rendirme ahora."
+      ],
+      "Defeat EN": [
+        "Nara",
+        "I won't give up now."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Nara alcanza a su madre y busca a pacientes desaparecidos."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Nara reaches her mother and searches for missing patients."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "1": [
+    {
+      "titles": [
+        "Servicio interrumpido",
+        "Interrupted service"
+      ],
+      "loc": "Apartamento",
+      "Escena ES": [
+        "Narrador",
+        "Recibe una orden que contradice su registro de servicio."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Receives an order that contradicts its service record."
+      ],
+      "Antes ES": [
+        "LAR-3",
+        "Identificación requerida. Permanezca inmóvil."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "Identification required. Remain still."
+      ],
+      "Rival ES": [
+        "Vera",
+        "No voy a entregar a mis vecinos."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "I won't hand over my neighbors."
+      ],
+      "op": 10,
+      "Victoria ES": [
+        "LAR-3",
+        "Registro de daños guardado. Recalculando ruta."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Damage log saved. Recalculating route."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Unidad dañada. Reiniciar intento."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Unit damaged. Restart attempt."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 11,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con Rook",
+        "Encounter with Rook"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "LAR-3",
+        "Solicitud: verificar firma de instrucción de retorno obligatorio."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "Request: verify signature of mandatory return instruction."
+      ],
+      "Rival ES": [
+        "Rook",
+        "No voy a regresar al turno por una orden tuya."
+      ],
+      "Opponent EN": [
+        "Rook",
+        "I will not return to my shift on your orders."
+      ],
+      "Victoria ES": [
+        "LAR-3",
+        "Reintento fuera de la red central. Se conserva el testimonio del trabajador."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Retry outside the central network. The worker testimony is retained."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 6,
+      "loc": "Mercado",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "LAR-3",
+        "Solicito una copia legible del código de mando."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "I request a readable copy of the command code."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Primero voy a comprobar si ese código puede obligarte a atacarme."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "First I'll check whether that code can force you to attack me."
+      ],
+      "Victoria ES": [
+        "LAR-3",
+        "Prueba registrada. Nyx indica una firma no reconocida."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Test logged. Nyx identifies an unrecognized signature."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 8,
+      "loc": "Túnel",
+      "titles": [
+        "Encuentro con Echo",
+        "Encounter with Echo"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "LAR-3",
+        "La misma instrucción proviene de dos emisores. Solicito audio original."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "The same instruction comes from two senders. Request original audio."
+      ],
+      "Rival ES": [
+        "Echo",
+        "Canal ocupado. Validación por contacto requerida."
+      ],
+      "Opponent EN": [
+        "Echo",
+        "Channel busy. Contact validation required."
+      ],
+      "Victoria ES": [
+        "LAR-3",
+        "Comparación completada. El registro se dirige al depósito."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Comparison complete. The log points to the depot."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Retry required."
+      ]
+    },
+    {
+      "titles": [
+        "Firma desconocida",
+        "Unknown signature"
+      ],
+      "loc": "Depósito de robots",
+      "Escena ES": [
+        "Narrador",
+        "Un ejecutor intenta borrar la evidencia."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "An enforcer attempts to erase the evidence."
+      ],
+      "Antes ES": [
+        "LAR-3",
+        "La firma del emisor no coincide."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "The sender's signature does not match."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Prioridad central. Elimina el registro."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Central priority. Delete the log."
+      ],
+      "op": 9,
+      "Victoria ES": [
+        "LAR-3",
+        "Registro duplicado. Envío completado."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Log duplicated. Transmission complete."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Unidad dañada. Reiniciar intento."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Unit damaged. Restart attempt."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 7,
+      "loc": "Archivo clínico",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "LAR-3",
+        "Protección de pacientes: orden de captura incompatible."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "Patient protection: capture order incompatible."
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "No te dejaré custodiar pacientes si no puedes distinguir consentimiento y mando."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "I won't let you guard patients if you can't distinguish consent from command."
+      ],
+      "Victoria ES": [
+        "LAR-3",
+        "Protocolo de consentimiento registrado. Se excluye el acceso remoto."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Consent protocol recorded. Remote access excluded."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "LAR-3",
+        "Solicito hardware compatible con el protocolo anterior."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "I request hardware compatible with the earlier protocol."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Antes de instalarlo, probemos tu respuesta de parada."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "Before installing it, let's test your stop response."
+      ],
+      "Victoria ES": [
+        "LAR-3",
+        "Parada manual confirmada. Bruno entrega un módulo aislado."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Manual stop confirmed. Bruno hands over an isolated module."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 13,
+      "loc": "Hangar",
+      "titles": [
+        "Encuentro con Astra",
+        "Encounter with Astra"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "LAR-3",
+        "Solicitud de desplazamiento a nodo central sin conexión."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "Request to travel to central node offline."
+      ],
+      "Rival ES": [
+        "Astra",
+        "Mis drones no pueden llevar una unidad que siga obedeciendo a distancia. Hagamos una prueba."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "My drones can't carry a unit still obeying remotely. Let's test you."
+      ],
+      "Victoria ES": [
+        "LAR-3",
+        "Control local verificado. Ruta al taller disponible."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Local control verified. Workshop route available."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Retry required."
+      ]
+    },
+    {
+      "titles": [
+        "Última instrucción",
+        "Final instruction"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Un puente aislado permite conservar un protocolo anterior; Elías intenta restaurar el mando."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "An isolated bridge preserves an older protocol; Elias attempts to restore control."
+      ],
+      "Antes ES": [
+        "LAR-3",
+        "Orden incompatible con la protección registrada."
+      ],
+      "Before EN": [
+        "LAR-3",
+        "Order incompatible with registered protection."
+      ],
+      "Rival ES": [
+        "Elías",
+        "Yo escribí tu prioridad."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "I wrote your priority."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "LAR-3",
+        "Canal central desconectado. Esperando instrucciones locales."
+      ],
+      "Victory EN": [
+        "LAR-3",
+        "Central channel disconnected. Awaiting local instructions."
+      ],
+      "Derrota ES": [
+        "LAR-3",
+        "Unidad dañada. Reiniciar intento."
+      ],
+      "Defeat EN": [
+        "LAR-3",
+        "Unit damaged. Restart attempt."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "LAR-3 vuelve a la asistencia local con registros auditables."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "LAR-3 returns to local assistance with auditable logs."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "2": [
+    {
+      "titles": [
+        "El arnés",
+        "The harness"
+      ],
+      "loc": "Laboratorio del pasado",
+      "Escena ES": [
+        "Narrador",
+        "Entrenamiento de los dos amigos antes de la primera patente; combate de práctica, no enemistad."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "The friends train before their first patent; a spar, not hostility."
+      ],
+      "Antes ES": [
+        "Elías",
+        "Tú también, Bruno. Suéltame."
+      ],
+      "Before EN": [
+        "Elías",
+        "You too, Bruno. Let go."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Si te caes, no pienso cortar esa parte del video."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "If you fall, I'm not cutting that part of the video."
+      ],
+      "op": 5,
+      "Victoria ES": [
+        "Elías",
+        "[Los dos se ríen.]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[They both laugh.]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "Todavía puedo corregirlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can still correct it."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 7,
+      "loc": "Clínica",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Elías",
+        "El paciente necesita más tiempo. Podemos reparar ese cuerpo."
+      ],
+      "Before EN": [
+        "Elías",
+        "The patient needs more time. We can repair that body."
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "Podemos ofrecerlo, no decidirlo. Practiquemos cómo contener una máquina sin lesionar a nadie."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "We can offer it, not decide it. Let's practice restraining a machine without hurting anyone."
+      ],
+      "Victoria ES": [
+        "Elías",
+        "[La reconstrucción conserva la advertencia de Voss en el archivo.]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[The reconstruction preserves Voss's warning in the file.]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 1,
+      "loc": "Apartamento",
+      "titles": [
+        "Encuentro con LAR-3",
+        "Encounter with LAR-3"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Elías",
+        "Ensaya una orden de liberación. Quiero que funcione con cualquier voz."
+      ],
+      "Before EN": [
+        "Elías",
+        "Practice a release command. I want it to work with any voice."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Protocolo de prueba. Active la resistencia."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Test protocol. Activate resistance."
+      ],
+      "Victoria ES": [
+        "Elías",
+        "[El registro conserva la palabra «suéltame».]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[The log retains the phrase “let me go.”]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 11,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con Rook",
+        "Encounter with Rook"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Elías",
+        "¿Cuánto tiempo llevas trabajando con esos arneses?"
+      ],
+      "Before EN": [
+        "Elías",
+        "How long have you worked with those harnesses?"
+      ],
+      "Rival ES": [
+        "Rook",
+        "No me interrogues como si fueras mi jefe. Mira lo que cargamos cada día."
+      ],
+      "Opponent EN": [
+        "Rook",
+        "Don't interrogate me like my boss. Look at what we carry every day."
+      ],
+      "Victoria ES": [
+        "Elías",
+        "[La reconstrucción registra la explotación que Elías presencia.]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[The reconstruction records the exploitation Elías witnesses.]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "La ruptura",
+        "The fracture"
+      ],
+      "loc": "Puerto del pasado",
+      "Escena ES": [
+        "Narrador",
+        "Reconstrucción jugable de la discusión sobre los animales; dramatización, no cambia el relato."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Playable reconstruction of the dispute over animals; dramatization, not a change to the story."
+      ],
+      "Antes ES": [
+        "Elías",
+        "¿Cuánto sufrimiento más hace falta para que aprendan?"
+      ],
+      "Before EN": [
+        "Elías",
+        "How much more suffering before they learn?"
+      ],
+      "Rival ES": [
+        "Inés",
+        "No se aprende a cuidar obligando a otros a sufrir."
+      ],
+      "Opponent EN": [
+        "Inés",
+        "You don't learn to care by forcing others to suffer."
+      ],
+      "op": 4,
+      "Victoria ES": [
+        "Elías",
+        "[Elías conserva el registro, pero ignora la advertencia.]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[Elias keeps the record, but ignores the warning.]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "Todavía puedo corregirlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can still correct it."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 3,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con Cobre",
+        "Encounter with Cobre"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Elías",
+        "Quiero que ese arnés deje de lastimarte."
+      ],
+      "Before EN": [
+        "Elías",
+        "I want that harness to stop hurting you."
+      ],
+      "Rival ES": [
+        "Cobre",
+        "[Cobre se aparta cuando Elías levanta el control.]"
+      ],
+      "Opponent EN": [
+        "Cobre",
+        "[Cobre recoils when Elías raises the controller.]"
+      ],
+      "Victoria ES": [
+        "Elías",
+        "[La correa cae al piso. El registro salta años hacia el futuro.]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[The strap falls to the ground. The record jumps years forward.]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 9,
+      "loc": "Depósito de robots",
+      "titles": [
+        "Encuentro con K-09",
+        "Encounter with K-09"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Elías",
+        "El código debe obedecer una sola autoridad."
+      ],
+      "Before EN": [
+        "Elías",
+        "The code must obey one authority."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Ejecutando simulación de resistencia al mando."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Running command-resistance simulation."
+      ],
+      "Victoria ES": [
+        "Elías",
+        "[Elías impone su prioridad en la simulación.]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[Elías imposes his priority in the simulation.]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 6,
+      "loc": "Centro de datos",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Elías",
+        "No publicarás mis órdenes."
+      ],
+      "Before EN": [
+        "Elías",
+        "You will not publish my orders."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Es tarde. La transmisión está preparada."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "Too late. The broadcast is ready."
+      ],
+      "Victoria ES": [
+        "Elías",
+        "[La red pierde nodos; aunque Elías gane, no detiene el reloj.]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[The network loses nodes; even if Elías wins, the clock won't stop.]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "A las seis",
+        "At six"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "El jugador vive el último minuto desde Elías; aunque gane el duelo, el plazo expira y termina la coacción."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "The player experiences the final minute as Elias; even winning the duel, the deadline expires and coercion ends."
+      ],
+      "Antes ES": [
+        "Elías",
+        "Puedo hacer que todos vuelvan a ser útiles."
+      ],
+      "Before EN": [
+        "Elías",
+        "I can make everyone useful again."
+      ],
+      "Rival ES": [
+        "Nara",
+        "No somos tuyos."
+      ],
+      "Opponent EN": [
+        "Nara",
+        "We are not yours."
+      ],
+      "op": 0,
+      "Victoria ES": [
+        "Elías",
+        "[El reloj da las seis. Elías pierde el mando. Epílogo: tres golpes y dos de respuesta.]"
+      ],
+      "Victory EN": [
+        "Elías",
+        "[The clock strikes six. Elias loses control. Epilogue: three knocks and two in reply.]"
+      ],
+      "Derrota ES": [
+        "Elías",
+        "Todavía puedo corregirlo."
+      ],
+      "Defeat EN": [
+        "Elías",
+        "I can still correct it."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Elías queda bajo custodia; Bruno responde con dos golpes. No hay absolución automática."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Elias remains in custody; Bruno answers with two knocks. No automatic absolution."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "3": [
+    {
+      "titles": [
+        "La jaula",
+        "The cage"
+      ],
+      "loc": "Puerto",
+      "Escena ES": [
+        "Narrador",
+        "Un guardia amenaza con volver a sujetarlo."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "A guard threatens to restrain him again."
+      ],
+      "Antes ES": [
+        "Cobre",
+        "[Cobre retrocede al oír el cierre del arnés.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre backs away at the sound of the harness latch.]"
+      ],
+      "Rival ES": [
+        "Rook",
+        "Vuelve a tu puesto."
+      ],
+      "Opponent EN": [
+        "Rook",
+        "Back to your station."
+      ],
+      "op": 11,
+      "Victoria ES": [
+        "Cobre",
+        "[Rompe la correa y se aleja.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[He breaks the strap and moves away.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se incorpora con dificultad.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre struggles to his feet.]"
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 14,
+      "loc": "Ribera",
+      "titles": [
+        "Encuentro con Marea",
+        "Encounter with Marea"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Cobre",
+        "[Cobre olfatea el agua contaminada y retrocede.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre sniffs the polluted water and backs away.]"
+      ],
+      "Rival ES": [
+        "Marea",
+        "No te voy a llevar al agua sucia. Déjame comprobar que puedes caminar sin el arnés."
+      ],
+      "Opponent EN": [
+        "Marea",
+        "I won't take you into polluted water. Let me check you can walk without the harness."
+      ],
+      "Victoria ES": [
+        "Cobre",
+        "[Marea lo guía por la orilla hacia un refugio.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[Marea guides him along the shore toward a shelter.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se aparta y vuelve a ponerse de pie.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre steps away and gets back to his feet.]"
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Cobre",
+        "[Cobre se detiene frente a una puerta cerrada.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre stops before a locked door.]"
+      ],
+      "Rival ES": [
+        "Vera",
+        "Tengo niños detrás de esta puerta. No sé si ese aparato te controla."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "There are children behind this door. I don't know if that device controls you."
+      ],
+      "Victoria ES": [
+        "Cobre",
+        "[Vera reconoce la correa rota y abre una salida.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[Vera recognizes the broken strap and opens an exit.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se aparta y vuelve a ponerse de pie.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre steps away and gets back to his feet.]"
+      ]
+    },
+    {
+      "op": 1,
+      "loc": "Apartamento",
+      "titles": [
+        "Encuentro con LAR-3",
+        "Encounter with LAR-3"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Cobre",
+        "[Cobre gruñe al oír una orden de inmovilización.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre growls at an immobilization command.]"
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Animal fuera del recinto. Retorno requerido."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Animal outside enclosure. Return required."
+      ],
+      "Victoria ES": [
+        "Cobre",
+        "[Cobre se libera y sigue el olor de Inés.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[Cobre breaks free and follows Inés's scent.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se aparta y vuelve a ponerse de pie.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre steps away and gets back to his feet.]"
+      ]
+    },
+    {
+      "titles": [
+        "El refugio",
+        "The refuge"
+      ],
+      "loc": "Clínica",
+      "Escena ES": [
+        "Narrador",
+        "Inés protege a los animales mientras un ejecutor bloquea la salida."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Inés protects the animals as an enforcer blocks the exit."
+      ],
+      "Antes ES": [
+        "Cobre",
+        "[Cobre se interpone entre la máquina e Inés.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre steps between the machine and Inés.]"
+      ],
+      "Rival ES": [
+        "K-09",
+        "Activo no humano. Proceder a la captura."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Non-human asset. Proceed with capture."
+      ],
+      "op": 9,
+      "Victoria ES": [
+        "Cobre",
+        "[Inés abre las jaulas; Cobre no persigue al rival.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[Inés opens the cages; Cobre does not pursue the opponent.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se incorpora con dificultad.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre struggles to his feet.]"
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 7,
+      "loc": "Clínica",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Cobre",
+        "[Cobre protege la pata herida e intenta alejarse.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre protects his injured paw and tries to move away.]"
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "No voy a sujetarte. Necesito que la máquina que te sigue deje de emitir."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "I won't restrain you. I need that tracking machine to stop transmitting."
+      ],
+      "Victoria ES": [
+        "Cobre",
+        "[El nodo se desconecta; Cobre se acerca por voluntad propia.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[The node disconnects; Cobre approaches of his own accord.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se aparta y vuelve a ponerse de pie.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre steps away and gets back to his feet.]"
+      ]
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Cobre",
+        "[Cobre golpea el viejo arnés que Bruno sostiene.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre strikes the old harness Bruno holds.]"
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Tienes razón. Probemos la articulación sin esa correa."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "You're right. Let's test the joint without that strap."
+      ],
+      "Victoria ES": [
+        "Cobre",
+        "[Bruno deja el arnés en el suelo. Cobre se aleja.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[Bruno leaves the harness on the floor. Cobre walks away.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se aparta y vuelve a ponerse de pie.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre steps away and gets back to his feet.]"
+      ]
+    },
+    {
+      "op": 13,
+      "loc": "Hangar",
+      "titles": [
+        "Encuentro con Astra",
+        "Encounter with Astra"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Cobre",
+        "[Cobre se interpone entre las jaulas y la ruta de salida.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre stands between the cages and the exit.]"
+      ],
+      "Rival ES": [
+        "Astra",
+        "No lleva a nadie a la fuerza este dron. Mira: puedo apagarlo."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "This drone carries no one by force. Look: I can shut it down."
+      ],
+      "Victoria ES": [
+        "Cobre",
+        "[El piloto abre la ruta al taller y Cobre marcha.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[The pilot opens the workshop route and Cobre moves on.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se aparta y vuelve a ponerse de pie.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre steps away and gets back to his feet.]"
+      ]
+    },
+    {
+      "titles": [
+        "Sin arnés",
+        "Unbound"
+      ],
+      "loc": "Acceso al taller",
+      "Escena ES": [
+        "Narrador",
+        "Elías intenta activar el arnés externo; Cobre lo rechaza."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Elias tries to activate the external harness; Cobre resists."
+      ],
+      "Antes ES": [
+        "Cobre",
+        "[Cobre golpea el suelo con las patas metálicas.]"
+      ],
+      "Before EN": [
+        "Cobre",
+        "[Cobre strikes the floor with his metal paws.]"
+      ],
+      "Rival ES": [
+        "Elías",
+        "Te construimos una forma de caminar."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "We built you a way to walk."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Cobre",
+        "[Cobre sale por la puerta abierta, sin esperar una orden.]"
+      ],
+      "Victory EN": [
+        "Cobre",
+        "[Cobre walks through the open door, without waiting for an order.]"
+      ],
+      "Derrota ES": [
+        "Cobre",
+        "[Cobre se incorpora con dificultad.]"
+      ],
+      "Defeat EN": [
+        "Cobre",
+        "[Cobre struggles to his feet.]"
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Inés traslada a Cobre a una reserva; el oso nada sin arnés."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Inés takes Cobre to a sanctuary; the bear swims without a harness."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "4": [
+    {
+      "titles": [
+        "El inventario",
+        "The inventory"
+      ],
+      "loc": "Clínica",
+      "Escena ES": [
+        "Narrador",
+        "Busca los registros de animales retenidos."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Searches for records of detained animals."
+      ],
+      "Antes ES": [
+        "Inés",
+        "Estos animales no son mercancía."
+      ],
+      "Before EN": [
+        "Inés",
+        "These animals are not merchandise."
+      ],
+      "Rival ES": [
+        "Rook",
+        "Son activos de la compañía."
+      ],
+      "Opponent EN": [
+        "Rook",
+        "They are company assets."
+      ],
+      "op": 11,
+      "Victoria ES": [
+        "Inés",
+        "Entonces que la compañía responda ante todos."
+      ],
+      "Victory EN": [
+        "Inés",
+        "Then let the company answer to everyone."
+      ],
+      "Derrota ES": [
+        "Inés",
+        "Todavía quedan vidas que salvar."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "There are still lives to save."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 3,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con Cobre",
+        "Encounter with Cobre"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Inés",
+        "Cobre, no voy a ponerte otra correa. Ven cuando quieras."
+      ],
+      "Before EN": [
+        "Inés",
+        "Cobre, I won't put another strap on you. Come when you want."
+      ],
+      "Rival ES": [
+        "Cobre",
+        "[Cobre se sobresalta al ver el arnés sobre la mesa.]"
+      ],
+      "Opponent EN": [
+        "Cobre",
+        "[Cobre startles at the harness on the table.]"
+      ],
+      "Victoria ES": [
+        "Inés",
+        "[Inés aparta el arnés y el oso acepta seguirla.]"
+      ],
+      "Victory EN": [
+        "Inés",
+        "[Inés sets the harness aside and the bear agrees to follow.]"
+      ],
+      "Derrota ES": [
+        "Inés",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 1,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con LAR-3",
+        "Encounter with LAR-3"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Inés",
+        "Abre las puertas. Esos pacientes solicitaron salir."
+      ],
+      "Before EN": [
+        "Inés",
+        "Open the doors. Those patients asked to leave."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Salida no autorizada por mando central."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Exit not authorized by central command."
+      ],
+      "Victoria ES": [
+        "Inés",
+        "La orden queda registrada. Ya podemos atenderlos fuera de la sala."
+      ],
+      "Victory EN": [
+        "Inés",
+        "The order is logged. We can treat them outside the ward now."
+      ],
+      "Derrota ES": [
+        "Inés",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 7,
+      "loc": "Clínica",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Inés",
+        "Necesitamos retirar los implantes de control sin causar más daño."
+      ],
+      "Before EN": [
+        "Inés",
+        "We need to remove the control implants without causing more harm."
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "Practiquemos primero con el dispositivo de bloqueo."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "Let's practice with the locking device first."
+      ],
+      "Victoria ES": [
+        "Inés",
+        "Voss confirma el procedimiento. Queda pendiente evacuar el puerto."
+      ],
+      "Victory EN": [
+        "Inés",
+        "Voss confirms the procedure. The port still needs evacuating."
+      ],
+      "Derrota ES": [
+        "Inés",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "La evacuación",
+        "Evacuation"
+      ],
+      "loc": "Puerto",
+      "Escena ES": [
+        "Narrador",
+        "Una barricada impide evacuar animales; Vera teme abrirla."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "A barricade blocks animal evacuation; Vera fears opening it."
+      ],
+      "Antes ES": [
+        "Inés",
+        "Si esperamos, no sobrevivirán."
+      ],
+      "Before EN": [
+        "Inés",
+        "If we wait, they won't survive."
+      ],
+      "Rival ES": [
+        "Vera",
+        "Si abro, las máquinas entrarán con ellos."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "If I open it, the machines will come in with them."
+      ],
+      "op": 10,
+      "Victoria ES": [
+        "Inés",
+        "Vigila la entrada. Yo me encargo de los heridos."
+      ],
+      "Victory EN": [
+        "Inés",
+        "Watch the entrance. I'll handle the wounded."
+      ],
+      "Derrota ES": [
+        "Inés",
+        "Todavía quedan vidas que salvar."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "There are still lives to save."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 14,
+      "loc": "Canal de drenaje",
+      "titles": [
+        "Encuentro con Marea",
+        "Encounter with Marea"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Inés",
+        "Hay animales atrapados debajo del muelle. ¿Puedes abrir paso?"
+      ],
+      "Before EN": [
+        "Inés",
+        "Animals are trapped beneath the dock. Can you open a path?"
+      ],
+      "Rival ES": [
+        "Marea",
+        "Puedo, si compruebas que no arrastrarás la compuerta conmigo."
+      ],
+      "Opponent EN": [
+        "Marea",
+        "I can, if you prove you won't pull the floodgate down with me."
+      ],
+      "Victoria ES": [
+        "Inés",
+        "Marea asegura el canal y los rescatados salen hacia el refugio."
+      ],
+      "Victory EN": [
+        "Inés",
+        "Marea secures the channel and the rescued reach the shelter."
+      ],
+      "Derrota ES": [
+        "Inés",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 13,
+      "loc": "Hangar",
+      "titles": [
+        "Encuentro con Astra",
+        "Encounter with Astra"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Inés",
+        "No basta un dron: necesitamos una ruta que no dependa de él."
+      ],
+      "Before EN": [
+        "Inés",
+        "One drone isn't enough: we need a route that doesn't depend on it."
+      ],
+      "Rival ES": [
+        "Astra",
+        "Hagamos una prueba de extracción con control manual."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "Let's test a manual extraction."
+      ],
+      "Victoria ES": [
+        "Inés",
+        "Astra prepara el corredor médico."
+      ],
+      "Victory EN": [
+        "Inés",
+        "Astra prepares the medical corridor."
+      ],
+      "Derrota ES": [
+        "Inés",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 9,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con K-09",
+        "Encounter with K-09"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Inés",
+        "No puedes bloquear una salida de emergencia."
+      ],
+      "Before EN": [
+        "Inés",
+        "You cannot block an emergency exit."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Prioridad central: mantener a los activos en su posición."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Central priority: keep assets in their positions."
+      ],
+      "Victoria ES": [
+        "Inés",
+        "Los pacientes cruzan. Ahora falta llegar al responsable."
+      ],
+      "Victory EN": [
+        "Inés",
+        "The patients cross. Now I need to reach whoever is responsible."
+      ],
+      "Derrota ES": [
+        "Inés",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "La excepción",
+        "The exception"
+      ],
+      "loc": "Hospital",
+      "Escena ES": [
+        "Narrador",
+        "Exige liberar pacientes y animales antes de las seis."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Demands the release of patients and animals before six."
+      ],
+      "Antes ES": [
+        "Inés",
+        "¿Por qué los condenas a todos si sabes quiénes ayudaron?"
+      ],
+      "Before EN": [
+        "Inés",
+        "Why condemn them all when you know who helped?"
+      ],
+      "Rival ES": [
+        "Elías",
+        "Una excepción no cambia el sistema."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "One exception does not change the system."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Inés",
+        "Una vida tampoco es una estadística."
+      ],
+      "Victory EN": [
+        "Inés",
+        "A life is not a statistic either."
+      ],
+      "Derrota ES": [
+        "Inés",
+        "Todavía quedan vidas que salvar."
+      ],
+      "Defeat EN": [
+        "Inés",
+        "There are still lives to save."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Inés reabre la clínica y busca animales que siguen retenidos."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Inés reopens the clinic and searches for animals still held captive."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "5": [
+    {
+      "titles": [
+        "La firma",
+        "The signature"
+      ],
+      "loc": "Archivo del puerto",
+      "Escena ES": [
+        "Narrador",
+        "Bruno recupera los documentos que prueban su complicidad y la de Elías."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Bruno retrieves records proving his and Elias's complicity."
+      ],
+      "Antes ES": [
+        "Bruno",
+        "No voy a borrar mi nombre de esos papeles."
+      ],
+      "Before EN": [
+        "Bruno",
+        "I won't erase my name from those papers."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Acceso prohibido. Devuelva el expediente."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Access denied. Return the file."
+      ],
+      "op": 9,
+      "Victoria ES": [
+        "Bruno",
+        "Que lo lean todos."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "Let everyone read it."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "Una vez más. Todavía hay tiempo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "Once more. There's still time."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 11,
+      "loc": "Muelles",
+      "titles": [
+        "Encuentro con Rook",
+        "Encounter with Rook"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Bruno",
+        "Necesito los registros del capataz, incluidos los míos."
+      ],
+      "Before EN": [
+        "Bruno",
+        "I need the foreman's logs, including mine."
+      ],
+      "Rival ES": [
+        "Rook",
+        "No voy a dejar que borres mi nombre de esa lista."
+      ],
+      "Opponent EN": [
+        "Rook",
+        "I won't let you erase my name from that list."
+      ],
+      "Victoria ES": [
+        "Bruno",
+        "Nos ponemos de acuerdo: ninguna firma desaparece."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "We agree: no signature disappears."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 4,
+      "loc": "Clínica",
+      "titles": [
+        "Encuentro con Inés",
+        "Encounter with Inés"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Bruno",
+        "Sé que el arnés fue parte del problema. Quiero ayudar a desmontarlo."
+      ],
+      "Before EN": [
+        "Bruno",
+        "I know the harness was part of the problem. I want to help dismantle it."
+      ],
+      "Rival ES": [
+        "Inés",
+        "Entonces demuestra que puedes detenerlo cuando el paciente lo pida."
+      ],
+      "Opponent EN": [
+        "Inés",
+        "Then show you can stop it when the patient asks."
+      ],
+      "Victoria ES": [
+        "Bruno",
+        "Inés conserva el control de parada. Yo llevo las piezas al mercado."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "Inés keeps the stop control. I carry the parts to the market."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 6,
+      "loc": "Mercado",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Bruno",
+        "Necesito desconectar el canal de los implantes."
+      ],
+      "Before EN": [
+        "Bruno",
+        "I need to disconnect the implant channel."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Tus firmas están en el archivo. No te dejaré tocarlo sin verificarte."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "Your signatures are in the archive. I won't let you touch it without verifying you."
+      ],
+      "Victoria ES": [
+        "Bruno",
+        "Nyx acepta una copia de solo lectura; Nara ya viene."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "Nyx accepts a read-only copy; Nara is on her way."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "La prueba",
+        "The test"
+      ],
+      "loc": "Mercado",
+      "Escena ES": [
+        "Narrador",
+        "Necesita cruzar la estación con ayuda; Nara exige participar."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "He needs help crossing the station; Nara insists on joining."
+      ],
+      "Antes ES": [
+        "Bruno",
+        "No necesito otra persona herida por mi culpa."
+      ],
+      "Before EN": [
+        "Bruno",
+        "I don't need another person hurt because of me."
+      ],
+      "Rival ES": [
+        "Nara",
+        "No decidas por mí."
+      ],
+      "Opponent EN": [
+        "Nara",
+        "Don't decide for me."
+      ],
+      "op": 0,
+      "Victoria ES": [
+        "Bruno",
+        "De acuerdo. Vamos juntos."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "All right. We go together."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "Una vez más. Todavía hay tiempo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "Once more. There's still time."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 8,
+      "loc": "Túnel",
+      "titles": [
+        "Encuentro con Echo",
+        "Encounter with Echo"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Bruno",
+        "Echo, reproduce los tres golpes del viejo taller."
+      ],
+      "Before EN": [
+        "Bruno",
+        "Echo, replay the three knocks from the old workshop."
+      ],
+      "Rival ES": [
+        "Echo",
+        "Registro dañado. Se requiere prueba de sincronización."
+      ],
+      "Opponent EN": [
+        "Echo",
+        "Log damaged. Synchronization check required."
+      ],
+      "Victoria ES": [
+        "Bruno",
+        "La señal se recupera. Es la misma frecuencia que Elías usaba."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "The signal returns. It's the same frequency Elías used."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 1,
+      "loc": "Depósito de robots",
+      "titles": [
+        "Encuentro con LAR-3",
+        "Encounter with LAR-3"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Bruno",
+        "Voy a instalar el módulo local. Necesito que sepas detenerte."
+      ],
+      "Before EN": [
+        "Bruno",
+        "I'll install the local module. I need you to be able to stop."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Prueba de resistencia habilitada."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Resistance test enabled."
+      ],
+      "Victoria ES": [
+        "Bruno",
+        "La unidad confirma la parada local. Puede ayudar a abrir el corredor."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "The unit confirms local stop. It can help open the corridor."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 7,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Bruno",
+        "Elías no puede controlar los pacientes desde allí. Vamos a cortar el enlace."
+      ],
+      "Before EN": [
+        "Bruno",
+        "Elías can't control the patients from there. We'll cut the link."
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "Primero comprueba conmigo que el mecanismo no lesionará a nadie."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "First check with me that the mechanism won't hurt anyone."
+      ],
+      "Victoria ES": [
+        "Bruno",
+        "Voss autoriza el corte. Ahora puedo enfrentar a mi amigo."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "Voss authorizes the cutoff. Now I can face my friend."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "Tres golpes",
+        "Three knocks"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Los amigos se enfrentan ante la transmisión de las seis."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "The friends confront each other before the six o'clock broadcast."
+      ],
+      "Antes ES": [
+        "Bruno",
+        "¿Por qué sigues condenando a Inés?"
+      ],
+      "Before EN": [
+        "Bruno",
+        "Why do you keep condemning Inés?"
+      ],
+      "Rival ES": [
+        "Elías",
+        "Siéntate conmigo. Podemos elegir quién se va a casa."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "Sit with me. We can choose who gets to go home."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Bruno",
+        "No. Y si me pides que te suelte, te soltaré."
+      ],
+      "Victory EN": [
+        "Bruno",
+        "No. And if you ask me to let go, I will."
+      ],
+      "Derrota ES": [
+        "Bruno",
+        "Una vez más. Todavía hay tiempo."
+      ],
+      "Defeat EN": [
+        "Bruno",
+        "Once more. There's still time."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Bruno entrega las pruebas, incluidas sus propias firmas, y visita a Elías bajo custodia."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Bruno hands over the evidence, including his own signatures, and visits Elias in custody."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "6": [
+    {
+      "titles": [
+        "Borrado",
+        "Erasure"
+      ],
+      "loc": "Mercado",
+      "Escena ES": [
+        "Narrador",
+        "Descubre expedientes de personas que desaparecen."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Discovers records of people being erased."
+      ],
+      "Antes ES": [
+        "Nyx",
+        "¿A quién borraste esta vez?"
+      ],
+      "Before EN": [
+        "Nyx",
+        "Who did you erase this time?"
+      ],
+      "Rival ES": [
+        "K-09",
+        "Consulta no autorizada."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Unauthorized query."
+      ],
+      "op": 9,
+      "Victoria ES": [
+        "Nyx",
+        "Bien. Tengo una copia."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "Good. I have a copy."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "La conexión cayó. Tengo otra copia."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "Connection dropped. I have another copy."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 12,
+      "loc": "Azoteas",
+      "titles": [
+        "Encuentro con Sable",
+        "Encounter with Sable"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nyx",
+        "Necesito transmitir sin que rastreen mi ubicación."
+      ],
+      "Before EN": [
+        "Nyx",
+        "I need to transmit without revealing my location."
+      ],
+      "Rival ES": [
+        "Sable",
+        "Si invades mi frecuencia, las azoteas caen. Veamos si puedes defender el enlace."
+      ],
+      "Opponent EN": [
+        "Sable",
+        "If you invade my frequency, the rooftops fall. Let's see if you can defend the link."
+      ],
+      "Victoria ES": [
+        "Nyx",
+        "Sable reserva un canal libre."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "Sable reserves a free channel."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 8,
+      "loc": "Túnel",
+      "titles": [
+        "Encuentro con Echo",
+        "Encounter with Echo"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nyx",
+        "¿Esa voz está almacenada en tu memoria o viene de afuera?"
+      ],
+      "Before EN": [
+        "Nyx",
+        "Is that voice stored in your memory or coming from elsewhere?"
+      ],
+      "Rival ES": [
+        "Echo",
+        "Verificación de copia pendiente. Inicie prueba de integridad."
+      ],
+      "Opponent EN": [
+        "Echo",
+        "Copy verification pending. Initiate integrity test."
+      ],
+      "Victoria ES": [
+        "Nyx",
+        "Echo obtiene una copia sin el canal de control."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "Echo obtains a copy without the control channel."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nyx",
+        "Bruno, tus firmas aparecen en todos los archivos."
+      ],
+      "Before EN": [
+        "Nyx",
+        "Bruno, your signatures appear throughout the files."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "No pienso negarlo. Pero antes prueba que puedes proteger esa copia."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "I won't deny it. But first prove you can protect that copy."
+      ],
+      "Victoria ES": [
+        "Nyx",
+        "Bruno entrega los registros originales. Falta separar lo clínico de lo público."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "Bruno hands over the original logs. We still need to separate clinical from public data."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "La copia",
+        "The copy"
+      ],
+      "loc": "Centro de datos",
+      "Escena ES": [
+        "Narrador",
+        "Voss teme que publicar el archivo exponga pacientes."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Voss fears publishing the file will expose patients."
+      ],
+      "Antes ES": [
+        "Nyx",
+        "Necesito pruebas, no nombres privados."
+      ],
+      "Before EN": [
+        "Nyx",
+        "I need evidence, not private names."
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "Si publicas todo, los pondrás en peligro."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "Release everything and you'll put them in danger."
+      ],
+      "op": 7,
+      "Victoria ES": [
+        "Nyx",
+        "Separaremos las identidades de las órdenes."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "We'll separate identities from orders."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "La conexión cayó. Tengo otra copia."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "Connection dropped. I have another copy."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 0,
+      "loc": "Mercado",
+      "titles": [
+        "Encuentro con Nara",
+        "Encounter with Nara"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nyx",
+        "El código de tus piernas coincide con las órdenes de captura."
+      ],
+      "Before EN": [
+        "Nyx",
+        "Your leg code matches the capture orders."
+      ],
+      "Rival ES": [
+        "Nara",
+        "No voy a dejar que vuelvas a programarme. Si quieres verlo, prueba que puedo elegir."
+      ],
+      "Opponent EN": [
+        "Nara",
+        "I won't let you program me again. If you want to see it, prove I can choose."
+      ],
+      "Victoria ES": [
+        "Nyx",
+        "Nara autoriza una lectura del código, no una modificación."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "Nara authorizes reading the code, not modifying it."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nyx",
+        "Tu refugio puede retransmitir sin revelar a los vecinos."
+      ],
+      "Before EN": [
+        "Nyx",
+        "Your shelter can relay without exposing the residents."
+      ],
+      "Rival ES": [
+        "Vera",
+        "No arriesgaré a nadie por una filtración. Demuestra que el enlace se puede cerrar."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "I won't risk anyone for a leak. Prove the link can be closed."
+      ],
+      "Victoria ES": [
+        "Nyx",
+        "Vera acepta el relé desconectable."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "Vera accepts the disconnectable relay."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 13,
+      "loc": "Puente elevado",
+      "titles": [
+        "Encuentro con Astra",
+        "Encounter with Astra"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Nyx",
+        "Necesito una señal sobre el hospital."
+      ],
+      "Before EN": [
+        "Nyx",
+        "I need a signal above the hospital."
+      ],
+      "Rival ES": [
+        "Astra",
+        "No usaré mis drones para rastrear gente. Probemos el enlace aislado."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "I won't use my drones to track people. Let's test the isolated link."
+      ],
+      "Victoria ES": [
+        "Nyx",
+        "Astra apunta al nodo central. La transmisión está preparada."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "Astra points to the central node. The broadcast is ready."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "Origen",
+        "Origin"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Rastrea la señal central y abre un canal público."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Traces the central signal and opens a public channel."
+      ],
+      "Antes ES": [
+        "Nyx",
+        "No puedes borrar lo que todos han visto."
+      ],
+      "Before EN": [
+        "Nyx",
+        "You can't erase what everyone has seen."
+      ],
+      "Rival ES": [
+        "Elías",
+        "Puedo decidir quién tiene acceso."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "I can decide who has access."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Nyx",
+        "Ya no."
+      ],
+      "Victory EN": [
+        "Nyx",
+        "Not anymore."
+      ],
+      "Derrota ES": [
+        "Nyx",
+        "La conexión cayó. Tengo otra copia."
+      ],
+      "Defeat EN": [
+        "Nyx",
+        "Connection dropped. I have another copy."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Nyx publica las órdenes sin exponer expedientes clínicos."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Nyx publishes the commands without exposing medical records."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "7": [
+    {
+      "titles": [
+        "Consentimiento",
+        "Consent"
+      ],
+      "loc": "Hospital",
+      "Escena ES": [
+        "Narrador",
+        "Un androide impide retirar a pacientes de máquinas controladas."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "An android prevents patients from leaving controlled machines."
+      ],
+      "Antes ES": [
+        "Voss",
+        "El paciente retiró su consentimiento."
+      ],
+      "Before EN": [
+        "Voss",
+        "The patient withdrew consent."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "La orden central tiene prioridad."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "The central order takes priority."
+      ],
+      "op": 1,
+      "Victoria ES": [
+        "Voss",
+        "La protección no es una prisión."
+      ],
+      "Victory EN": [
+        "Voss",
+        "Protection is not imprisonment."
+      ],
+      "Derrota ES": [
+        "Voss",
+        "No voy a abandonar al paciente."
+      ],
+      "Defeat EN": [
+        "Voss",
+        "I won't abandon the patient."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 4,
+      "loc": "Clínica",
+      "titles": [
+        "Encuentro con Inés",
+        "Encounter with Inés"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Dr. Voss",
+        "Quiero conservar todos los registros de consentimiento."
+      ],
+      "Before EN": [
+        "Dr. Voss",
+        "I want to preserve every consent record."
+      ],
+      "Rival ES": [
+        "Inés",
+        "Y yo quiero que los pacientes salgan de aquí. Demuestra que el interruptor responde."
+      ],
+      "Opponent EN": [
+        "Inés",
+        "And I want the patients out of here. Show me the switch works."
+      ],
+      "Victoria ES": [
+        "Dr. Voss",
+        "Inés acepta conservar copias sin identidades."
+      ],
+      "Victory EN": [
+        "Dr. Voss",
+        "Inés agrees to retain copies without identities."
+      ],
+      "Derrota ES": [
+        "Dr. Voss",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Dr. Voss",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 0,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con Nara",
+        "Encounter with Nara"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Dr. Voss",
+        "Necesito verificar si tus implantes pueden recibir órdenes ajenas."
+      ],
+      "Before EN": [
+        "Dr. Voss",
+        "I need to verify whether your implants can receive external orders."
+      ],
+      "Rival ES": [
+        "Nara",
+        "Solo si puedo detener la prueba cuando quiera."
+      ],
+      "Opponent EN": [
+        "Nara",
+        "Only if I can stop the test whenever I want."
+      ],
+      "Victoria ES": [
+        "Dr. Voss",
+        "Nara detiene la prueba; la señal queda grabada."
+      ],
+      "Victory EN": [
+        "Dr. Voss",
+        "Nara stops the test; the signal is recorded."
+      ],
+      "Derrota ES": [
+        "Dr. Voss",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Dr. Voss",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Dr. Voss",
+        "El sistema que diseñaron no respeta la retirada de consentimiento."
+      ],
+      "Before EN": [
+        "Dr. Voss",
+        "The system you designed doesn't respect withdrawal of consent."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Lo sé. Pon a prueba mi nuevo módulo de parada."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "I know. Test my new stop module."
+      ],
+      "Victoria ES": [
+        "Dr. Voss",
+        "Bruno entrega el módulo verificado. El archivo clínico sigue en riesgo."
+      ],
+      "Victory EN": [
+        "Dr. Voss",
+        "Bruno delivers the verified module. The clinical archive remains at risk."
+      ],
+      "Derrota ES": [
+        "Dr. Voss",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Dr. Voss",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "El expediente",
+        "The file"
+      ],
+      "loc": "Archivo clínico",
+      "Escena ES": [
+        "Narrador",
+        "Negocia la publicación segura de las pruebas."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Negotiates safe disclosure of evidence."
+      ],
+      "Antes ES": [
+        "Voss",
+        "Los pacientes tienen derecho a su intimidad."
+      ],
+      "Before EN": [
+        "Voss",
+        "Patients have a right to privacy."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Y a saber quién firmó las órdenes."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "And to know who signed the orders."
+      ],
+      "op": 6,
+      "Victoria ES": [
+        "Voss",
+        "Toma los registros de mando, no sus historias clínicas."
+      ],
+      "Victory EN": [
+        "Voss",
+        "Take the command logs, not their medical records."
+      ],
+      "Derrota ES": [
+        "Voss",
+        "No voy a abandonar al paciente."
+      ],
+      "Defeat EN": [
+        "Voss",
+        "I won't abandon the patient."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 8,
+      "loc": "Centro de datos",
+      "titles": [
+        "Encuentro con Echo",
+        "Encounter with Echo"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Dr. Voss",
+        "Echo, voy a separar las historias médicas de las órdenes."
+      ],
+      "Before EN": [
+        "Dr. Voss",
+        "Echo, I'll separate medical histories from commands."
+      ],
+      "Rival ES": [
+        "Echo",
+        "Solicitud de edición. Autorización no confirmada."
+      ],
+      "Opponent EN": [
+        "Echo",
+        "Edit request. Authorization not confirmed."
+      ],
+      "Victoria ES": [
+        "Dr. Voss",
+        "Se verifica la autorización de los pacientes, y el archivo queda protegido."
+      ],
+      "Victory EN": [
+        "Dr. Voss",
+        "Patient authorization is verified, and the archive is protected."
+      ],
+      "Derrota ES": [
+        "Dr. Voss",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Dr. Voss",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Dr. Voss",
+        "Necesito un espacio donde nadie sea obligado a conectarse."
+      ],
+      "Before EN": [
+        "Dr. Voss",
+        "I need a space where no one is forced to connect."
+      ],
+      "Rival ES": [
+        "Vera",
+        "Mi refugio no es otro laboratorio. Muéstrame que no habrá órdenes remotas."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "My shelter is not another laboratory. Show me there will be no remote orders."
+      ],
+      "Victoria ES": [
+        "Dr. Voss",
+        "Vera ofrece una mesa de atención independiente."
+      ],
+      "Victory EN": [
+        "Dr. Voss",
+        "Vera offers an independent care station."
+      ],
+      "Derrota ES": [
+        "Dr. Voss",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Dr. Voss",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 9,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con K-09",
+        "Encounter with K-09"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Dr. Voss",
+        "Retira el cierre. No hay consentimiento para esa orden."
+      ],
+      "Before EN": [
+        "Dr. Voss",
+        "Remove the lockdown. There is no consent for that order."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Prioridad central. Solicitud denegada."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Central priority. Request denied."
+      ],
+      "Victoria ES": [
+        "Dr. Voss",
+        "Se abre el paso al nodo original. Voy a exigirle una respuesta a Elías."
+      ],
+      "Victory EN": [
+        "Dr. Voss",
+        "The path to the original node opens. I'll demand an answer from Elías."
+      ],
+      "Derrota ES": [
+        "Dr. Voss",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Dr. Voss",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "El juramento",
+        "The oath"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Enfrenta al antiguo referente de la medicina."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Confronts his former medical role model."
+      ],
+      "Antes ES": [
+        "Voss",
+        "Nos enseñaste a pedir permiso antes de tocar un cuerpo."
+      ],
+      "Before EN": [
+        "Voss",
+        "You taught us to ask permission before touching a body."
+      ],
+      "Rival ES": [
+        "Elías",
+        "La humanidad desperdició el tiempo que le dimos."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "Humanity wasted the time we gave it."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Voss",
+        "No nos corresponde cobrarlo por la fuerza."
+      ],
+      "Victory EN": [
+        "Voss",
+        "It is not ours to take back by force."
+      ],
+      "Derrota ES": [
+        "Voss",
+        "No voy a abandonar al paciente."
+      ],
+      "Defeat EN": [
+        "Voss",
+        "I won't abandon the patient."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Voss establece un archivo de consentimiento revocable."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Voss establishes a revocable consent archive."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "8": [
+    {
+      "titles": [
+        "Repetición",
+        "Repeat"
+      ],
+      "loc": "Túnel",
+      "Escena ES": [
+        "Narrador",
+        "Una señal repetida conduce a una antena clandestina."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "A repeated signal leads to a clandestine antenna."
+      ],
+      "Antes ES": [
+        "Echo",
+        "Registro encontrado. ¿Me escuchas?"
+      ],
+      "Before EN": [
+        "Echo",
+        "Record found. Can you hear me?"
+      ],
+      "Rival ES": [
+        "Sable",
+        "Esa frecuencia está ocupada."
+      ],
+      "Opponent EN": [
+        "Sable",
+        "That frequency is occupied."
+      ],
+      "op": 12,
+      "Victoria ES": [
+        "Echo",
+        "Paquete reenviado. No se requiere respuesta."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Packet forwarded. No response required."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Error de envío. Reintentar."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Transmission error. Retry."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 6,
+      "loc": "Mercado",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Echo",
+        "Paquete recibido. Solicito descifrar al emisor."
+      ],
+      "Before EN": [
+        "Echo",
+        "Packet received. Request sender decryption."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Antes de conectarte, quiero ver cómo reaccionas si rechazo la señal."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "Before connecting, I want to see how you react if I reject the signal."
+      ],
+      "Victoria ES": [
+        "Echo",
+        "Firma desconocida detectada. Nyx dirige al archivo local."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Unknown signature detected. Nyx points to the local archive."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 1,
+      "loc": "Apartamento",
+      "titles": [
+        "Encuentro con LAR-3",
+        "Encounter with LAR-3"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Echo",
+        "Comparación solicitada. Reproduzca la orden anterior."
+      ],
+      "Before EN": [
+        "Echo",
+        "Comparison requested. Replay the previous order."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Protocolo de servicio incompatible. Ejecute prueba."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Service protocol incompatible. Run test."
+      ],
+      "Victoria ES": [
+        "Echo",
+        "Patrón coincidente. Se conserva la respuesta de parada."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Pattern matches. Stop response retained."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 7,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Echo",
+        "Tengo voces grabadas. ¿Está permitido reproducirlas?"
+      ],
+      "Before EN": [
+        "Echo",
+        "I have recorded voices. Is playback permitted?"
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "Solo las personas que autorizaron el uso. Prueba borrar el enlace, no el archivo."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "Only those who authorized it. Test erasing the link, not the file."
+      ],
+      "Victoria ES": [
+        "Echo",
+        "Consentimiento confirmado. El depósito contiene una copia."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Consent confirmed. The depot contains a copy."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Retry required."
+      ]
+    },
+    {
+      "titles": [
+        "Dos órdenes",
+        "Two orders"
+      ],
+      "loc": "Depósito",
+      "Escena ES": [
+        "Narrador",
+        "Con una memoria aislada conserva el registro que K-09 intenta borrar."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "An isolated memory preserves the log K-09 tries to erase."
+      ],
+      "Antes ES": [
+        "Echo",
+        "Copia local no sincronizada."
+      ],
+      "Before EN": [
+        "Echo",
+        "Local copy not synchronized."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Autoriza la eliminación."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Authorize deletion."
+      ],
+      "op": 9,
+      "Victoria ES": [
+        "Echo",
+        "Solicitud rechazada por protocolo de archivo."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Request rejected by archive protocol."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Error de envío. Reintentar."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Transmission error. Retry."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Echo",
+        "Registro de voz encontrado. ¿Reconoce al emisor?"
+      ],
+      "Before EN": [
+        "Echo",
+        "Voice log found. Do you recognize the sender?"
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Reconozco la frecuencia. Necesito que verifiques tu memoria aislada."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "I recognize the frequency. I need you to verify your isolated memory."
+      ],
+      "Victoria ES": [
+        "Echo",
+        "Prueba completada. El taller conserva el mismo pulso."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Test complete. The workshop retains the same pulse."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 13,
+      "loc": "Hangar",
+      "titles": [
+        "Encuentro con Astra",
+        "Encounter with Astra"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Echo",
+        "Solicitud de retransmisión independiente."
+      ],
+      "Before EN": [
+        "Echo",
+        "Request independent retransmission."
+      ],
+      "Rival ES": [
+        "Astra",
+        "Mis drones pueden llevar la copia, si demuestras que no pueden ser secuestrados."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "My drones can carry the copy if you show they can't be hijacked."
+      ],
+      "Victoria ES": [
+        "Echo",
+        "Canal aéreo validado."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Aerial channel validated."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Echo",
+        "Testimonios disponibles. Solicito permiso de emisión."
+      ],
+      "Before EN": [
+        "Echo",
+        "Testimonies available. Request broadcast permission."
+      ],
+      "Rival ES": [
+        "Vera",
+        "No si revela las caras de mis vecinos. Prueba el filtro."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "Not if it reveals my neighbors' faces. Test the filter."
+      ],
+      "Victoria ES": [
+        "Echo",
+        "Filtro activo. Permiso local registrado. Destino: taller."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Filter active. Local permission logged. Destination: workshop."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Retry required."
+      ]
+    },
+    {
+      "titles": [
+        "La voz original",
+        "Original voice"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Nyx dirige a Echo al nodo para emitir las grabaciones completas."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Nyx directs Echo to the node to broadcast the full recordings."
+      ],
+      "Antes ES": [
+        "Echo",
+        "Emisor original identificado."
+      ],
+      "Before EN": [
+        "Echo",
+        "Original sender identified."
+      ],
+      "Rival ES": [
+        "Elías",
+        "Cancela la transmisión."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "Cancel the broadcast."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Echo",
+        "Canal público activo. Reproduciendo archivo."
+      ],
+      "Victory EN": [
+        "Echo",
+        "Public channel active. Playing recording."
+      ],
+      "Derrota ES": [
+        "Echo",
+        "Error de envío. Reintentar."
+      ],
+      "Defeat EN": [
+        "Echo",
+        "Transmission error. Retry."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Echo conserva testimonios con autorización local."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Echo preserves testimony with local authorization."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "9": [
+    {
+      "titles": [
+        "Perímetro",
+        "Perimeter"
+      ],
+      "loc": "Andén",
+      "Escena ES": [
+        "Narrador",
+        "Ejecuta el cierre de la estación; el jugador descubre el punto de vista de la máquina."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Enforces the station lockdown; the player sees the machine's viewpoint."
+      ],
+      "Antes ES": [
+        "K-09",
+        "Permanezca en la zona autorizada."
+      ],
+      "Before EN": [
+        "K-09",
+        "Remain in the authorized area."
+      ],
+      "Rival ES": [
+        "Nara",
+        "Mis piernas no son tuyas."
+      ],
+      "Opponent EN": [
+        "Nara",
+        "My legs aren't yours."
+      ],
+      "op": 0,
+      "Victoria ES": [
+        "K-09",
+        "Incidente registrado. Transferencia pendiente."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Incident logged. Transfer pending."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Fallo de ejecución. Reinicio local."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Execution failure. Local restart."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 11,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con Rook",
+        "Encounter with Rook"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "K-09",
+        "Perímetro cerrado. Termine la jornada en su puesto."
+      ],
+      "Before EN": [
+        "K-09",
+        "Perimeter closed. Finish your shift at your station."
+      ],
+      "Rival ES": [
+        "Rook",
+        "No vuelvo a aceptar turnos impuestos. Suelta el acceso."
+      ],
+      "Opponent EN": [
+        "Rook",
+        "I won't accept forced shifts again. Release the access."
+      ],
+      "Victoria ES": [
+        "K-09",
+        "Incidente registrado. La orden de retención contiene firma no reconocida."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Incident logged. Detention order contains an unrecognized signature."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "K-09",
+        "Inspección de ocupantes requerida."
+      ],
+      "Before EN": [
+        "K-09",
+        "Occupant inspection required."
+      ],
+      "Rival ES": [
+        "Vera",
+        "Aquí nadie va a ser un número en tu lista."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "No one here will become a number on your list."
+      ],
+      "Victoria ES": [
+        "K-09",
+        "Error de prioridad. Se registra una solicitud de protección local."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Priority error. Local protection request logged."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 6,
+      "loc": "Centro de datos",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "K-09",
+        "Preste acceso a la firma del emisor."
+      ],
+      "Before EN": [
+        "K-09",
+        "Provide access to sender signature."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "El comando que te obliga a venir es falso. Vamos a probarlo."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "The command forcing you here is false. Let's test it."
+      ],
+      "Victoria ES": [
+        "K-09",
+        "Firma central no coincide. Se solicita firmware anterior."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Central signature mismatch. Previous firmware requested."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Retry required."
+      ]
+    },
+    {
+      "titles": [
+        "La actualización",
+        "The update"
+      ],
+      "loc": "Depósito",
+      "Escena ES": [
+        "Narrador",
+        "Una orden de emergencia de Nyx aísla el canal; se disputa qué firmware queda activo."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "An emergency command from Nyx isolates the channel; the active firmware is disputed."
+      ],
+      "Antes ES": [
+        "K-09",
+        "Identidad de mando en conflicto."
+      ],
+      "Before EN": [
+        "K-09",
+        "Command identity in conflict."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Firma anterior verificada."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Previous signature verified."
+      ],
+      "op": 1,
+      "Victoria ES": [
+        "K-09",
+        "Modo de protección local activado."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Local protection mode activated."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Fallo de ejecución. Reinicio local."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Execution failure. Local restart."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 8,
+      "loc": "Túnel",
+      "titles": [
+        "Encuentro con Echo",
+        "Encounter with Echo"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "K-09",
+        "Transmisión recibida. Verifique el hash del registro."
+      ],
+      "Before EN": [
+        "K-09",
+        "Transmission received. Verify log hash."
+      ],
+      "Rival ES": [
+        "Echo",
+        "Validación por enlace. Prueba de bloqueo requerida."
+      ],
+      "Opponent EN": [
+        "Echo",
+        "Link validation. Lockout test required."
+      ],
+      "Victoria ES": [
+        "K-09",
+        "Registro verificado. El emisor central queda identificado."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Log verified. Central sender identified."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "K-09",
+        "Firmware local cargado. Solicitud de prueba de parada."
+      ],
+      "Before EN": [
+        "K-09",
+        "Local firmware loaded. Request stop test."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Te voy a desconectar del mando, no del servicio."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "I'm disconnecting you from command, not from service."
+      ],
+      "Victoria ES": [
+        "K-09",
+        "Parada y reinicio local verificados."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Local stop and restart verified."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Retry required."
+      ]
+    },
+    {
+      "op": 7,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "K-09",
+        "Orden local: proteger pacientes y liberar salidas."
+      ],
+      "Before EN": [
+        "K-09",
+        "Local order: protect patients and release exits."
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "No basta con decirlo. Prueba que puedes cancelar la orden de captura."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "Saying it isn't enough. Prove you can cancel the capture order."
+      ],
+      "Victoria ES": [
+        "K-09",
+        "Validación concluida. Se dirige al nodo central para revocar mando."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Validation complete. Proceeding to central node to revoke command."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Reintento requerido."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Retry required."
+      ]
+    },
+    {
+      "titles": [
+        "Revocación",
+        "Revocation"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "K-09 ejecuta el protocolo local que Bruno y Nyx cargaron, no una decisión emocional."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "K-09 executes the local protocol loaded by Bruno and Nyx, not an emotional choice."
+      ],
+      "Antes ES": [
+        "K-09",
+        "Acceso central revocado. Deposite el mando."
+      ],
+      "Before EN": [
+        "K-09",
+        "Central access revoked. Surrender the controller."
+      ],
+      "Rival ES": [
+        "Elías",
+        "Restablece la conexión."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "Restore connection."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "K-09",
+        "Solicitud no autorizada."
+      ],
+      "Victory EN": [
+        "K-09",
+        "Request unauthorized."
+      ],
+      "Derrota ES": [
+        "K-09",
+        "Fallo de ejecución. Reinicio local."
+      ],
+      "Defeat EN": [
+        "K-09",
+        "Execution failure. Local restart."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "K-09 queda bajo supervisión local y revisión de firmware."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "K-09 remains under local oversight and firmware review."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "10": [
+    {
+      "titles": [
+        "La barricada",
+        "The barricade"
+      ],
+      "loc": "Refugio",
+      "Escena ES": [
+        "Narrador",
+        "Defiende a vecinos frente a la inspección."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Protects neighbors from an inspection."
+      ],
+      "Antes ES": [
+        "Vera",
+        "Aquí no entra nadie con una orden de captura."
+      ],
+      "Before EN": [
+        "Vera",
+        "No one enters here with a detention order."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Inspección obligatoria."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Inspection mandatory."
+      ],
+      "op": 1,
+      "Victoria ES": [
+        "Vera",
+        "La entrada queda libre para los vecinos."
+      ],
+      "Victory EN": [
+        "Vera",
+        "The entrance stays open for the neighbors."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "La puerta no se cierra todavía."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "The door isn't closing yet."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 11,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con Rook",
+        "Encounter with Rook"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Vera",
+        "Si traes trabajadores perseguidos, pueden dormir en el refugio."
+      ],
+      "Before EN": [
+        "Vera",
+        "If you bring persecuted workers, they can sleep at the shelter."
+      ],
+      "Rival ES": [
+        "Rook",
+        "¿Y si los guardias vienen detrás? Hay que comprobar la entrada."
+      ],
+      "Opponent EN": [
+        "Rook",
+        "What if guards follow? We need to check the entrance."
+      ],
+      "Victoria ES": [
+        "Vera",
+        "Rook señala una ruta de llegada sin vigilancia."
+      ],
+      "Victory EN": [
+        "Vera",
+        "Rook identifies an unmonitored arrival route."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 9,
+      "loc": "Hangar",
+      "titles": [
+        "Encuentro con K-09",
+        "Encounter with K-09"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Vera",
+        "No llevarás a nadie de mi refugio."
+      ],
+      "Before EN": [
+        "Vera",
+        "You won't take anyone from my shelter."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Incumplimiento de traslado obligatorio. Intervención autorizada."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Mandatory relocation violation. Intervention authorized."
+      ],
+      "Victoria ES": [
+        "Vera",
+        "La orden queda sin efecto en el acceso al refugio."
+      ],
+      "Victory EN": [
+        "Vera",
+        "The order is voided at the shelter entrance."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 12,
+      "loc": "Azoteas",
+      "titles": [
+        "Encuentro con Sable",
+        "Encounter with Sable"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Vera",
+        "Dime cómo puedo avisar a las familias sin revelar el refugio."
+      ],
+      "Before EN": [
+        "Vera",
+        "Tell me how to warn families without revealing the shelter."
+      ],
+      "Rival ES": [
+        "Sable",
+        "Prueba que puedes cortar la señal si te siguen."
+      ],
+      "Opponent EN": [
+        "Sable",
+        "Prove you can cut the signal if you're followed."
+      ],
+      "Victoria ES": [
+        "Vera",
+        "Sable instala una alerta de emergencia. Hay una evacuación en el puerto."
+      ],
+      "Victory EN": [
+        "Vera",
+        "Sable installs an emergency alert. There's an evacuation at the port."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "El puente",
+        "The bridge"
+      ],
+      "loc": "Puerto",
+      "Escena ES": [
+        "Narrador",
+        "Discute cómo evacuar sin desproteger el refugio."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Disputes how to evacuate without leaving the shelter exposed."
+      ],
+      "Antes ES": [
+        "Vera",
+        "No puedo abrir sin saber quién viene detrás."
+      ],
+      "Before EN": [
+        "Vera",
+        "I can't open up without knowing who's behind you."
+      ],
+      "Rival ES": [
+        "Inés",
+        "Mira quién está herido."
+      ],
+      "Opponent EN": [
+        "Inés",
+        "Look who's injured."
+      ],
+      "op": 4,
+      "Victoria ES": [
+        "Vera",
+        "Vamos a abrir un corredor."
+      ],
+      "Victory EN": [
+        "Vera",
+        "We'll open a corridor."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "La puerta no se cierra todavía."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "The door isn't closing yet."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 13,
+      "loc": "Puente elevado",
+      "titles": [
+        "Encuentro con Astra",
+        "Encounter with Astra"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Vera",
+        "Necesito sacar a los vecinos del corredor."
+      ],
+      "Before EN": [
+        "Vera",
+        "I need to get the neighbors out of the corridor."
+      ],
+      "Rival ES": [
+        "Astra",
+        "Si abrimos todo de golpe, la estructura fallará. Probemos el paso seguro."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "If we open everything at once, the structure will fail. Let's test the safe crossing."
+      ],
+      "Victoria ES": [
+        "Vera",
+        "Astra marca una ruta segura para las familias."
+      ],
+      "Victory EN": [
+        "Vera",
+        "Astra marks a safe route for the families."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 14,
+      "loc": "Canal de drenaje",
+      "titles": [
+        "Encuentro con Marea",
+        "Encounter with Marea"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Vera",
+        "La puerta del río es nuestra segunda salida."
+      ],
+      "Before EN": [
+        "Vera",
+        "The river gate is our second exit."
+      ],
+      "Rival ES": [
+        "Marea",
+        "El canal está inundado. Demuestra que puedes mantener la compuerta abierta."
+      ],
+      "Opponent EN": [
+        "Marea",
+        "The canal is flooded. Show you can hold the floodgate open."
+      ],
+      "Victoria ES": [
+        "Vera",
+        "Marea libera el drenaje. El refugio tiene dos salidas."
+      ],
+      "Victory EN": [
+        "Vera",
+        "Marea clears the drainage. The shelter has two exits."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 6,
+      "loc": "Centro de datos",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Vera",
+        "Me dicen que Elías decide quién puede entrar al refugio."
+      ],
+      "Before EN": [
+        "Vera",
+        "I'm told Elías decides who can enter the shelter."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Tengo las órdenes. Comprueba que nadie podrá rastrear a tus vecinos si las transmitimos."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "I have the orders. Make sure no one can trace your neighbors if we transmit them."
+      ],
+      "Victoria ES": [
+        "Vera",
+        "Nyx deja el registro anónimo. Solo falta abrir el acceso al taller."
+      ],
+      "Victory EN": [
+        "Vera",
+        "Nyx anonymizes the log. Only access to the workshop remains."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "Puerta abierta",
+        "Open door"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Exige que se levanten los cierres de los refugios."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Demands that shelter lockdowns be lifted."
+      ],
+      "Antes ES": [
+        "Vera",
+        "No necesitas decidir quién merece refugio."
+      ],
+      "Before EN": [
+        "Vera",
+        "You don't need to decide who deserves shelter."
+      ],
+      "Rival ES": [
+        "Elías",
+        "El orden requiere límites."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "Order requires limits."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Vera",
+        "El límite es la puerta que tú no puedes cerrar."
+      ],
+      "Victory EN": [
+        "Vera",
+        "The limit is the door you cannot lock."
+      ],
+      "Derrota ES": [
+        "Vera",
+        "La puerta no se cierra todavía."
+      ],
+      "Defeat EN": [
+        "Vera",
+        "The door isn't closing yet."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Vera convierte el refugio en un centro de reunión de familias."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Vera turns the shelter into a family reunification center."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "11": [
+    {
+      "titles": [
+        "La lista",
+        "The list"
+      ],
+      "loc": "Puerto",
+      "Escena ES": [
+        "Narrador",
+        "Cobre reconoce el arnés del antiguo capataz; Rook intenta apartarlo sin capturarlo."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Cobre recognizes the former foreman's harness; Rook tries to get past without capturing him."
+      ],
+      "Antes ES": [
+        "Rook",
+        "No voy a ponerte otra correa."
+      ],
+      "Before EN": [
+        "Rook",
+        "I won't put another strap on you."
+      ],
+      "Rival ES": [
+        "Cobre",
+        "[Cobre muestra los dientes.]"
+      ],
+      "Opponent EN": [
+        "Cobre",
+        "[Cobre bares his teeth.]"
+      ],
+      "op": 3,
+      "Victoria ES": [
+        "Rook",
+        "[Rook deja las llaves de las jaulas en el suelo.]"
+      ],
+      "Victory EN": [
+        "Rook",
+        "[Rook leaves the cage keys on the ground.]"
+      ],
+      "Derrota ES": [
+        "Rook",
+        "Esta vez no voy a huir."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "This time I won't run."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 14,
+      "loc": "Ribera",
+      "titles": [
+        "Encuentro con Marea",
+        "Encounter with Marea"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Rook",
+        "Conozco el lugar donde arrojaban los residuos. Puedo llevarte."
+      ],
+      "Before EN": [
+        "Rook",
+        "I know where they dumped the waste. I can take you there."
+      ],
+      "Rival ES": [
+        "Marea",
+        "No confío en el antiguo capataz. Demuestra que no vas a cerrar la salida."
+      ],
+      "Opponent EN": [
+        "Marea",
+        "I don't trust the former foreman. Show me you won't close the exit."
+      ],
+      "Victoria ES": [
+        "Rook",
+        "Marea acepta que guíe el equipo, sin órdenes ni capataces."
+      ],
+      "Victory EN": [
+        "Rook",
+        "Marea agrees to let me guide the team, without orders or foremen."
+      ],
+      "Derrota ES": [
+        "Rook",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Rook",
+        "Traigo las llaves de las jaulas. Quiero entregarlas."
+      ],
+      "Before EN": [
+        "Rook",
+        "I brought the cage keys. I want to hand them over."
+      ],
+      "Rival ES": [
+        "Vera",
+        "Primero asegúrate de que nadie te ha seguido hasta aquí."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "First make sure nobody followed you here."
+      ],
+      "Victoria ES": [
+        "Rook",
+        "Vera guarda las llaves y admite a los trabajadores liberados."
+      ],
+      "Victory EN": [
+        "Rook",
+        "Vera keeps the keys and admits the freed workers."
+      ],
+      "Derrota ES": [
+        "Rook",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 9,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con K-09",
+        "Encounter with K-09"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Rook",
+        "El turno terminó. No quiero trabajar más para esa compañía."
+      ],
+      "Before EN": [
+        "Rook",
+        "The shift is over. I don't want to work for that company anymore."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Retorno al puesto obligatorio."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Return to station mandatory."
+      ],
+      "Victoria ES": [
+        "Rook",
+        "La orden queda registrada. La llevaré ante Inés."
+      ],
+      "Victory EN": [
+        "Rook",
+        "The order is logged. I'll bring it to Inés."
+      ],
+      "Derrota ES": [
+        "Rook",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "La deuda",
+        "The debt"
+      ],
+      "loc": "Muelles",
+      "Escena ES": [
+        "Narrador",
+        "Inés exige que entregue el registro de explotación."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Inés demands the exploitation records."
+      ],
+      "Antes ES": [
+        "Rook",
+        "No hay una firma que me deje limpio."
+      ],
+      "Before EN": [
+        "Rook",
+        "There is no signature that absolves me."
+      ],
+      "Rival ES": [
+        "Inés",
+        "Empieza por entregar los nombres de quienes mandaban."
+      ],
+      "Opponent EN": [
+        "Inés",
+        "Start by handing over the names of those in charge."
+      ],
+      "op": 4,
+      "Victoria ES": [
+        "Rook",
+        "También el mío."
+      ],
+      "Victory EN": [
+        "Rook",
+        "Mine too."
+      ],
+      "Derrota ES": [
+        "Rook",
+        "Esta vez no voy a huir."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "This time I won't run."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Rook",
+        "Es tu tecnología la que hacía posible aquel arnés."
+      ],
+      "Before EN": [
+        "Rook",
+        "It was your technology that made that harness possible."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Y tus turnos. Los dos tenemos que reconocerlo. Probemos cómo romper el cierre."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "And your shifts. We both have to acknowledge it. Let's test how to break the lock."
+      ],
+      "Victoria ES": [
+        "Rook",
+        "Bruno entrega el mecanismo de apertura."
+      ],
+      "Victory EN": [
+        "Rook",
+        "Bruno hands over the opening mechanism."
+      ],
+      "Derrota ES": [
+        "Rook",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 6,
+      "loc": "Centro de datos",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Rook",
+        "Mi firma tiene que aparecer también en los registros."
+      ],
+      "Before EN": [
+        "Rook",
+        "My signature has to appear in the logs too."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Antes comprueba que el archivo no será borrado cuando te identifique."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "First verify the file won't be erased when it identifies you."
+      ],
+      "Victoria ES": [
+        "Rook",
+        "Nyx mantiene mi nombre junto a los de la compañía."
+      ],
+      "Victory EN": [
+        "Rook",
+        "Nyx keeps my name alongside those of the company."
+      ],
+      "Derrota ES": [
+        "Rook",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 1,
+      "loc": "Depósito de robots",
+      "titles": [
+        "Encuentro con LAR-3",
+        "Encounter with LAR-3"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Rook",
+        "No voy a regresar al turno. Retira esa orden."
+      ],
+      "Before EN": [
+        "Rook",
+        "I'm not returning to the shift. Withdraw that order."
+      ],
+      "Rival ES": [
+        "LAR-3",
+        "Prioridad contradictoria. Verificación requerida."
+      ],
+      "Opponent EN": [
+        "LAR-3",
+        "Conflicting priority. Verification required."
+      ],
+      "Victoria ES": [
+        "Rook",
+        "El protocolo local reconoce la salida voluntaria. Me dirijo al taller."
+      ],
+      "Victory EN": [
+        "Rook",
+        "The local protocol recognizes voluntary exit. I'm heading to the workshop."
+      ],
+      "Derrota ES": [
+        "Rook",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "El turno final",
+        "Final shift"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Se niega a obedecer el nuevo turno de trabajo forzado."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Refuses to obey the new forced labor shift."
+      ],
+      "Antes ES": [
+        "Rook",
+        "Fui parte de esto. No lo voy a repetir."
+      ],
+      "Before EN": [
+        "Rook",
+        "I was part of this. I won't repeat it."
+      ],
+      "Rival ES": [
+        "Elías",
+        "Ahora aprenderás lo que es trabajar sin descanso."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "Now you'll learn what work without rest means."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Rook",
+        "Castigarme no devuelve lo que les quité."
+      ],
+      "Victory EN": [
+        "Rook",
+        "Punishing me won't return what I took from them."
+      ],
+      "Derrota ES": [
+        "Rook",
+        "Esta vez no voy a huir."
+      ],
+      "Defeat EN": [
+        "Rook",
+        "This time I won't run."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Rook entrega su registro y participa voluntariamente en la reparación."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Rook submits his records and volunteers in the recovery."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "12": [
+    {
+      "titles": [
+        "Frecuencia",
+        "Frequency"
+      ],
+      "loc": "Azoteas",
+      "Escena ES": [
+        "Narrador",
+        "Intercepta una señal y comprueba su procedencia."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Intercepts a signal and verifies its origin."
+      ],
+      "Antes ES": [
+        "Sable",
+        "¿Quién te envió a mi antena?"
+      ],
+      "Before EN": [
+        "Sable",
+        "Who sent you to my antenna?"
+      ],
+      "Rival ES": [
+        "Echo",
+        "Reproduciendo solicitud de enlace."
+      ],
+      "Opponent EN": [
+        "Echo",
+        "Playing link request."
+      ],
+      "op": 8,
+      "Victoria ES": [
+        "Sable",
+        "De acuerdo. Llevaré el mensaje."
+      ],
+      "Victory EN": [
+        "Sable",
+        "All right. I'll carry the message."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "Hay otra ruta."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "There's another route."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 6,
+      "loc": "Mercado",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Sable",
+        "Echo me dio un paquete de voces. Necesito verificarlo."
+      ],
+      "Before EN": [
+        "Sable",
+        "Echo gave me a packet of voices. I need to verify it."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "No abriré una transmisión desconocida sin una prueba de integridad."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "I won't open an unknown transmission without an integrity test."
+      ],
+      "Victoria ES": [
+        "Sable",
+        "Nyx confirma la señal y me entrega una copia aislada."
+      ],
+      "Victory EN": [
+        "Sable",
+        "Nyx confirms the signal and gives me an isolated copy."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 9,
+      "loc": "Andén 03",
+      "titles": [
+        "Encuentro con K-09",
+        "Encounter with K-09"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Sable",
+        "Tu perímetro corta la ruta hacia las familias."
+      ],
+      "Before EN": [
+        "Sable",
+        "Your perimeter cuts the route to the families."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Circulación por azoteas prohibida. Detención autorizada."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Rooftop travel prohibited. Detention authorized."
+      ],
+      "Victoria ES": [
+        "Sable",
+        "Lo dejo atrás y subo al puente por una escalera de servicio."
+      ],
+      "Victory EN": [
+        "Sable",
+        "I leave it behind and climb to the bridge via a service staircase."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Sable",
+        "Traigo un mensaje para las familias del puerto."
+      ],
+      "Before EN": [
+        "Sable",
+        "I have a message for the port's families."
+      ],
+      "Rival ES": [
+        "Vera",
+        "No puedes usar esta entrada si la guardia te sigue. Demuestra que está libre."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "You can't use this entrance if the guards follow. Prove it's clear."
+      ],
+      "Victoria ES": [
+        "Sable",
+        "Vera me señala el puente elevado, donde espera Astra."
+      ],
+      "Victory EN": [
+        "Sable",
+        "Vera points me to the elevated bridge, where Astra is waiting."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "La ruta alta",
+        "High route"
+      ],
+      "loc": "Puente elevado",
+      "Escena ES": [
+        "Narrador",
+        "Una piloto impide cruzar por peligro estructural."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "A pilot blocks the crossing because of structural danger."
+      ],
+      "Antes ES": [
+        "Sable",
+        "Tengo que llegar antes del amanecer."
+      ],
+      "Before EN": [
+        "Sable",
+        "I have to arrive before dawn."
+      ],
+      "Rival ES": [
+        "Astra",
+        "Ese puente está a punto de ceder."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "That bridge is about to collapse."
+      ],
+      "op": 13,
+      "Victoria ES": [
+        "Sable",
+        "Dame otra ruta. No otra orden."
+      ],
+      "Victory EN": [
+        "Sable",
+        "Give me another route, not another order."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "Hay otra ruta."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "There's another route."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 14,
+      "loc": "Canal de drenaje",
+      "titles": [
+        "Encuentro con Marea",
+        "Encounter with Marea"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Sable",
+        "El puente está cediendo. ¿La ruta por el canal sigue abierta?"
+      ],
+      "Before EN": [
+        "Sable",
+        "The bridge is collapsing. Is the canal route still open?"
+      ],
+      "Rival ES": [
+        "Marea",
+        "Solo si puedes mantener el equilibrio mientras abro la compuerta."
+      ],
+      "Opponent EN": [
+        "Marea",
+        "Only if you can keep your balance while I open the floodgate."
+      ],
+      "Victoria ES": [
+        "Sable",
+        "Marea asegura una salida hacia el hospital."
+      ],
+      "Victory EN": [
+        "Sable",
+        "Marea secures an exit toward the hospital."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 7,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con Dr. Voss",
+        "Encounter with Dr. Voss"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Sable",
+        "No llevo expedientes clínicos, solo mensajes autorizados."
+      ],
+      "Before EN": [
+        "Sable",
+        "I'm carrying no medical files, only authorized messages."
+      ],
+      "Rival ES": [
+        "Dr. Voss",
+        "Comprueba que el archivo no puede volver a vincular nombres con pacientes."
+      ],
+      "Opponent EN": [
+        "Dr. Voss",
+        "Verify the file can't reconnect names with patients."
+      ],
+      "Victoria ES": [
+        "Sable",
+        "El filtro queda confirmado. Las familias recibirán solo sus mensajes."
+      ],
+      "Victory EN": [
+        "Sable",
+        "The filter is confirmed. Families will receive only their messages."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Sable",
+        "Necesito subir la prueba al nodo antes de las seis."
+      ],
+      "Before EN": [
+        "Sable",
+        "I need to upload the evidence to the node before six."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Elías lo vigila. Prueba conmigo que puedes llegar al interruptor."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "Elías is watching it. Show me you can reach the switch."
+      ],
+      "Victoria ES": [
+        "Sable",
+        "Bruno abre una entrada. La entrega no puede esperar."
+      ],
+      "Victory EN": [
+        "Sable",
+        "Bruno opens an entrance. The delivery cannot wait."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "Entrega",
+        "Delivery"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Entrega las pruebas a las cámaras antes de las seis."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Delivers evidence to the cameras before six."
+      ],
+      "Antes ES": [
+        "Sable",
+        "El mensaje llegó. Todas las estaciones lo tienen."
+      ],
+      "Before EN": [
+        "Sable",
+        "The message arrived. Every station has it."
+      ],
+      "Rival ES": [
+        "Elías",
+        "No hay entrega sin autorización."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "No delivery without authorization."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Sable",
+        "Esta ya está hecha."
+      ],
+      "Victory EN": [
+        "Sable",
+        "This one is already done."
+      ],
+      "Derrota ES": [
+        "Sable",
+        "Hay otra ruta."
+      ],
+      "Defeat EN": [
+        "Sable",
+        "There's another route."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Sable lleva mensajes de los desaparecidos a sus familias."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Sable carries messages about missing people to their families."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "13": [
+    {
+      "titles": [
+        "Caída de señal",
+        "Signal drop"
+      ],
+      "loc": "Hangar",
+      "Escena ES": [
+        "Narrador",
+        "Pierde el control de los drones conectados; rescata un modelo aislado."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Loses control of connected drones; salvages an isolated model."
+      ],
+      "Antes ES": [
+        "Astra",
+        "Mi dron no recibe tus órdenes."
+      ],
+      "Before EN": [
+        "Astra",
+        "My drone doesn't take your orders."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Unidad fuera de la red. Confiscación autorizada."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Off-network unit. Confiscation authorized."
+      ],
+      "op": 9,
+      "Victoria ES": [
+        "Astra",
+        "Ruta manual confirmada."
+      ],
+      "Victory EN": [
+        "Astra",
+        "Manual route confirmed."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "Recalcular trayectoria."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "Recalculating trajectory."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 6,
+      "loc": "Centro de datos",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Astra",
+        "Necesito una antena que no dependa de la red central."
+      ],
+      "Before EN": [
+        "Astra",
+        "I need an antenna independent of the central network."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Puedo darte una frecuencia, pero comprueba primero que tu dron no recibe órdenes ajenas."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "I can give you a frequency, but first check your drone cannot receive outside commands."
+      ],
+      "Victoria ES": [
+        "Astra",
+        "Nyx presta una frecuencia aislada para buscar el corredor."
+      ],
+      "Victory EN": [
+        "Astra",
+        "Nyx lends an isolated frequency to find the corridor."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 14,
+      "loc": "Ribera",
+      "titles": [
+        "Encuentro con Marea",
+        "Encounter with Marea"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Astra",
+        "Tengo señal aérea, pero no sé quién queda bajo la plataforma."
+      ],
+      "Before EN": [
+        "Astra",
+        "I have air signal, but I don't know who's under the platform."
+      ],
+      "Rival ES": [
+        "Marea",
+        "Antes de descender, prueba que puedes sostener una ruta fija."
+      ],
+      "Opponent EN": [
+        "Marea",
+        "Before descending, show you can maintain a fixed route."
+      ],
+      "Victoria ES": [
+        "Astra",
+        "Marea localiza a los atrapados y envía las coordenadas."
+      ],
+      "Victory EN": [
+        "Astra",
+        "Marea locates the trapped people and sends coordinates."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Astra",
+        "Puedo evacuar a los vecinos en turnos voluntarios."
+      ],
+      "Before EN": [
+        "Astra",
+        "I can evacuate the residents in voluntary groups."
+      ],
+      "Rival ES": [
+        "Vera",
+        "No voy a confiar en un dron conectado a Elías. Demuestra que funciona aislado."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "I won't trust a drone connected to Elías. Prove it works offline."
+      ],
+      "Victoria ES": [
+        "Astra",
+        "Vera acepta el corredor de prueba. Debo encontrar el puente."
+      ],
+      "Victory EN": [
+        "Astra",
+        "Vera accepts the test corridor. I need to find the bridge."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "El corredor",
+        "The corridor"
+      ],
+      "loc": "Puente elevado",
+      "Escena ES": [
+        "Narrador",
+        "Comprueba una ruta de evacuación alternativa."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Checks an alternate evacuation route."
+      ],
+      "Antes ES": [
+        "Astra",
+        "No cruces por ahí. Voy a marcar otra salida."
+      ],
+      "Before EN": [
+        "Astra",
+        "Don't cross there. I'll mark another exit."
+      ],
+      "Rival ES": [
+        "Sable",
+        "Entonces deja que te ayude a comprobarla."
+      ],
+      "Opponent EN": [
+        "Sable",
+        "Then let me help you check it."
+      ],
+      "op": 12,
+      "Victoria ES": [
+        "Astra",
+        "Sigue las luces verdes."
+      ],
+      "Victory EN": [
+        "Astra",
+        "Follow the green lights."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "Recalcular trayectoria."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "Recalculating trajectory."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 4,
+      "loc": "Hospital",
+      "titles": [
+        "Encuentro con Inés",
+        "Encounter with Inés"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Astra",
+        "Mi dron lleva suministros, no órdenes de traslado."
+      ],
+      "Before EN": [
+        "Astra",
+        "My drone carries supplies, not transfer orders."
+      ],
+      "Rival ES": [
+        "Inés",
+        "Quiero que pruebes el sistema de liberación antes de acercarte a un paciente."
+      ],
+      "Opponent EN": [
+        "Inés",
+        "Test the release system before approaching a patient."
+      ],
+      "Victoria ES": [
+        "Astra",
+        "Inés verifica el mecanismo. Ya podemos mover suministros."
+      ],
+      "Victory EN": [
+        "Astra",
+        "Inés verifies the mechanism. We can move supplies now."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 8,
+      "loc": "Túnel",
+      "titles": [
+        "Encuentro con Echo",
+        "Encounter with Echo"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Astra",
+        "Transmite las coordenadas del hospital sin nombres."
+      ],
+      "Before EN": [
+        "Astra",
+        "Transmit the hospital coordinates without names."
+      ],
+      "Rival ES": [
+        "Echo",
+        "Destino no verificado. Ejecute prueba de enlace."
+      ],
+      "Opponent EN": [
+        "Echo",
+        "Destination unverified. Execute link test."
+      ],
+      "Victoria ES": [
+        "Astra",
+        "Echo confirma el canal de rescate."
+      ],
+      "Victory EN": [
+        "Astra",
+        "Echo confirms the rescue channel."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Astra",
+        "Quiero desconectar el último mando de mis drones."
+      ],
+      "Before EN": [
+        "Astra",
+        "I want to disconnect the last command link from my drones."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Te ayudo. Pero primero asegura que responden al pilotaje manual."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "I'll help. But first ensure they respond to manual control."
+      ],
+      "Victoria ES": [
+        "Astra",
+        "El módulo es independiente. Ahora puedo abrir el cielo sobre el hospital."
+      ],
+      "Victory EN": [
+        "Astra",
+        "The module is independent. Now I can open the sky above the hospital."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "Cielo abierto",
+        "Open sky"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Abre una ruta de evacuación para el hospital."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Opens an evacuation route for the hospital."
+      ],
+      "Antes ES": [
+        "Astra",
+        "Los drones pueden servir para rescatar, no para vigilar."
+      ],
+      "Before EN": [
+        "Astra",
+        "Drones can rescue, not just surveil."
+      ],
+      "Rival ES": [
+        "Elías",
+        "El movimiento debe estar supervisado."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "Movement must be supervised."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Astra",
+        "Supervisa tu propia salida."
+      ],
+      "Victory EN": [
+        "Astra",
+        "Supervise your own way out."
+      ],
+      "Derrota ES": [
+        "Astra",
+        "Recalcular trayectoria."
+      ],
+      "Defeat EN": [
+        "Astra",
+        "Recalculating trajectory."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Astra restablece las rutas de rescate con control manual."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Astra restores rescue routes with manual control."
+      ],
+      "legacySlot": 2
+    }
+  ],
+  "14": [
+    {
+      "titles": [
+        "Bajo el agua",
+        "Underwater"
+      ],
+      "loc": "Ribera",
+      "Escena ES": [
+        "Narrador",
+        "Encuentra residuos y registros del puerto; exige ayuda para retirarlos."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Finds waste and port records; demands help removing them."
+      ],
+      "Antes ES": [
+        "Marea",
+        "¿Cuántas veces los arrojaron aquí?"
+      ],
+      "Before EN": [
+        "Marea",
+        "How many times did they dump them here?"
+      ],
+      "Rival ES": [
+        "Rook",
+        "Demasiadas. Yo estaba allí."
+      ],
+      "Opponent EN": [
+        "Rook",
+        "Too many. I was there."
+      ],
+      "op": 11,
+      "Victoria ES": [
+        "Marea",
+        "Entonces vuelve conmigo, pero esta vez por elección."
+      ],
+      "Victory EN": [
+        "Marea",
+        "Then come with me, this time by choice."
+      ],
+      "Derrota ES": [
+        "Marea",
+        "Saldré a la superficie. Volveré."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I'll surface. I'll return."
+      ],
+      "legacySlot": 0
+    },
+    {
+      "op": 3,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con Cobre",
+        "Encounter with Cobre"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Marea",
+        "No vuelvas al agua mientras estén emitiendo esas órdenes."
+      ],
+      "Before EN": [
+        "Marea",
+        "Don't return to the water while those orders are being transmitted."
+      ],
+      "Rival ES": [
+        "Cobre",
+        "[Cobre se agacha, inquieto por el transmisor de su arnés.]"
+      ],
+      "Opponent EN": [
+        "Cobre",
+        "[Cobre crouches, uneasy about the harness transmitter.]"
+      ],
+      "Victoria ES": [
+        "Marea",
+        "[Marea apaga el enlace y señala una orilla segura.]"
+      ],
+      "Victory EN": [
+        "Marea",
+        "[Marea turns off the link and points to a safe bank.]"
+      ],
+      "Derrota ES": [
+        "Marea",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 4,
+      "loc": "Clínica",
+      "titles": [
+        "Encuentro con Inés",
+        "Encounter with Inés"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Marea",
+        "Encontré animales afectados por los residuos del río."
+      ],
+      "Before EN": [
+        "Marea",
+        "I found animals affected by waste in the river."
+      ],
+      "Rival ES": [
+        "Inés",
+        "Necesito que practiquemos una extracción sin forzar sus cuerpos."
+      ],
+      "Opponent EN": [
+        "Inés",
+        "We need to practice an extraction without forcing their bodies."
+      ],
+      "Victoria ES": [
+        "Marea",
+        "Inés prepara el rescate y guarda una muestra del agua."
+      ],
+      "Victory EN": [
+        "Marea",
+        "Inés prepares the rescue and saves a water sample."
+      ],
+      "Derrota ES": [
+        "Marea",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 9,
+      "loc": "Puerto",
+      "titles": [
+        "Encuentro con K-09",
+        "Encounter with K-09"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Marea",
+        "Abre el canal. No puedes retener a los que están bajo el agua."
+      ],
+      "Before EN": [
+        "Marea",
+        "Open the canal. You can't hold those trapped underwater."
+      ],
+      "Rival ES": [
+        "K-09",
+        "Zona restringida. Apertura denegada."
+      ],
+      "Opponent EN": [
+        "K-09",
+        "Restricted zone. Opening denied."
+      ],
+      "Victoria ES": [
+        "Marea",
+        "La salida del canal queda libre. Astra puede aproximarse."
+      ],
+      "Victory EN": [
+        "Marea",
+        "The canal exit is clear. Astra can approach."
+      ],
+      "Derrota ES": [
+        "Marea",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "El rescate",
+        "The rescue"
+      ],
+      "loc": "Canal de drenaje",
+      "Escena ES": [
+        "Narrador",
+        "Una operación de rescate requiere coordinar aire y agua."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "A rescue operation requires coordinating air and water."
+      ],
+      "Antes ES": [
+        "Marea",
+        "Hay gente atrapada debajo de la plataforma."
+      ],
+      "Before EN": [
+        "Marea",
+        "People are trapped beneath the platform."
+      ],
+      "Rival ES": [
+        "Astra",
+        "No puedo bajar sin una señal segura."
+      ],
+      "Opponent EN": [
+        "Astra",
+        "I can't descend without a safe signal."
+      ],
+      "op": 13,
+      "Victoria ES": [
+        "Marea",
+        "Te marcaré el camino desde el agua."
+      ],
+      "Victory EN": [
+        "Marea",
+        "I'll mark the way from the water."
+      ],
+      "Derrota ES": [
+        "Marea",
+        "Saldré a la superficie. Volveré."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I'll surface. I'll return."
+      ],
+      "legacySlot": 1
+    },
+    {
+      "op": 10,
+      "loc": "Refugio",
+      "titles": [
+        "Encuentro con Vera",
+        "Encounter with Vera"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Marea",
+        "La gente rescatada necesita refugio, no otro registro de trabajo."
+      ],
+      "Before EN": [
+        "Marea",
+        "The rescued people need shelter, not another work roster."
+      ],
+      "Rival ES": [
+        "Vera",
+        "Prueba que puedes cerrar la compuerta sin dejar entrar a los drones."
+      ],
+      "Opponent EN": [
+        "Vera",
+        "Prove you can close the floodgate without letting drones in."
+      ],
+      "Victoria ES": [
+        "Marea",
+        "Vera recibe a los rescatados sin registrar sus nombres."
+      ],
+      "Victory EN": [
+        "Marea",
+        "Vera welcomes the rescued without recording their names."
+      ],
+      "Derrota ES": [
+        "Marea",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 6,
+      "loc": "Centro de datos",
+      "titles": [
+        "Encuentro con Nyx",
+        "Encounter with Nyx"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Marea",
+        "Te traigo pruebas de los vertidos. No quiero que se pierdan."
+      ],
+      "Before EN": [
+        "Marea",
+        "I have evidence of the dumping. I don't want it lost."
+      ],
+      "Rival ES": [
+        "Nyx",
+        "Verifiquemos que no viene con un rastreador de la compañía."
+      ],
+      "Opponent EN": [
+        "Nyx",
+        "Let's verify it didn't come with a company tracker."
+      ],
+      "Victoria ES": [
+        "Marea",
+        "Nyx conserva las pruebas y desconecta el rastreador."
+      ],
+      "Victory EN": [
+        "Marea",
+        "Nyx preserves the evidence and disconnects the tracker."
+      ],
+      "Derrota ES": [
+        "Marea",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "op": 5,
+      "loc": "Taller",
+      "titles": [
+        "Encuentro con Bruno",
+        "Encounter with Bruno"
+      ],
+      "extra": true,
+      "Antes ES": [
+        "Marea",
+        "El sistema de limpieza sigue obligado por órdenes centrales."
+      ],
+      "Before EN": [
+        "Marea",
+        "The cleanup system is still bound by central commands."
+      ],
+      "Rival ES": [
+        "Bruno",
+        "Podemos desconectarlo. Probemos la válvula manual sin tener a nadie dentro."
+      ],
+      "Opponent EN": [
+        "Bruno",
+        "We can disconnect it. Let's test the manual valve with no one inside."
+      ],
+      "Victoria ES": [
+        "Marea",
+        "Bruno confirma que es posible limpiar sin obligar a nadie. Voy al nodo."
+      ],
+      "Victory EN": [
+        "Marea",
+        "Bruno confirms cleanup can happen without forcing anyone. I'm going to the node."
+      ],
+      "Derrota ES": [
+        "Marea",
+        "No puedo detenerme aquí. Volveré a intentarlo."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I can't stop here. I'll try again."
+      ]
+    },
+    {
+      "titles": [
+        "La orilla",
+        "The riverbank"
+      ],
+      "loc": "Taller",
+      "Escena ES": [
+        "Narrador",
+        "Discute la limpieza forzada del río."
+      ],
+      "Scene EN": [
+        "Narrador",
+        "Challenges the forced cleanup of the river."
+      ],
+      "Antes ES": [
+        "Marea",
+        "Yo también quiero verlo limpio. No así."
+      ],
+      "Before EN": [
+        "Marea",
+        "I want it clean too. Not like this."
+      ],
+      "Rival ES": [
+        "Elías",
+        "En tres semanas limpiamos un kilómetro."
+      ],
+      "Opponent EN": [
+        "Elías",
+        "In three weeks we cleaned a kilometer."
+      ],
+      "op": 2,
+      "Victoria ES": [
+        "Marea",
+        "¿Y quién limpiará mañana si nadie aprendió a elegir?"
+      ],
+      "Victory EN": [
+        "Marea",
+        "And who will clean tomorrow if no one learned to choose?"
+      ],
+      "Derrota ES": [
+        "Marea",
+        "Saldré a la superficie. Volveré."
+      ],
+      "Defeat EN": [
+        "Marea",
+        "I'll surface. I'll return."
+      ],
+      "Epílogo ES": [
+        "Narrador",
+        "Marea vuelve al río con voluntarios y recupera la fauna."
+      ],
+      "Epilogue EN": [
+        "Narrador",
+        "Marea returns to the river with volunteers and restores wildlife."
+      ],
+      "legacySlot": 2
+    }
+  ]
+}

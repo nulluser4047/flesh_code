@@ -10,6 +10,8 @@ Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antig
 
 ## Cómo probarlo
 
+**Versión 0.24 — Campañas ampliadas y animaciones de KO:** [Jugar](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v024_repo.html). 15 rutas de nueve duelos; progreso guardado y Elías desbloqueable tras 7 de las 14 campañas iniciales. 60 fotogramas de caída: cuatro poses por luchador.
+
 **Versión 0.23 — Historia y especiales:** [Jugar en el navegador](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v023_repo.html) · [HTML](output/FLESH_CODE_v023_repo.html). 15 luchadores, 45 retratos expresivos, 12 fondos nuevos, 15 especiales y campañas bilingües. Elías se desbloquea al completar una campaña. Las nueve incorporaciones utilizan atlas iniciales de 16 poses; falta pulir animaciones y balance.
 
 **Versión 0.18 — Historia de Nara:** [archivo HTML](output/FLESH_CODE_v018_repo.html). Descargá el archivo y abrilo en el navegador con conexión a internet; carga los recursos del repositorio sin necesidad de descargar todo el ZIP.
