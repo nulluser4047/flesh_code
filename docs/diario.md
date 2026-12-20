@@ -97,3 +97,8 @@ Probé a Nara contra Elías en Entrenamiento. Al ver la patada alta noté que la
 De la portada me gustaba cómo se miraban Nara y Elías. Quise conservar eso y cambiar la luz de todo el juego. Para la versión 0.17 tomé como referencia dos fotos de calles con carteles de neón. El violeta domina el andén y se refleja en el piso mojado. Usé celeste y rosa para distinguir a los jugadores desde la selección hasta el combate, y verde para avisar que el especial está listo. Dejé la música anterior mientras elijo las pistas definitivas.
 
 En las patadas me molestaba que la pierna quedara tan rígida. Trabajé la flexión de la rodilla antes del golpe y la vuelta a la guardia. Sumé una patada corta agachada y una barrida para cada personaje. También agregué el doble salto. Puedo elegir cuándo dar el segundo impulso mientras estoy en el aire.
+
+
+## 20 de diciembre de 2026 — Combate aéreo y arena de Vera (v0.25)
+
+El refugio original tenía muebles en el plano del combate; ahora la pelea ocurre en un espacio de entrenamiento despejado, mientras los diálogos conservan el refugio original. Añadí estados de salto y ataque aéreo a la CPU, con distintos ritmos de salto según el personaje, posibilidad de doble salto, contraataques, combos y ventanas para responder. Creé 45 poses nuevas: salto, puñetazo y patada en el aire para los quince luchadores. Probé la lógica con los quince personajes; aún falta pulir la fluidez y el equilibrio mediante partidas reales.

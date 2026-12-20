@@ -10,6 +10,8 @@ Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antig
 
 ## Cómo probarlo
 
+**Versión 0.25 — Refugio y combate aéreo:** [Jugar](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v025_repo.html). Arena de Vera despejada, 45 poses de salto y ataque aéreo, IA con persecución, contragolpes, dobles saltos y recuperación. Se conserva el progreso de la v0.24.
+
 **Versión 0.24 — Campañas ampliadas y animaciones de KO:** [Jugar](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v024_repo.html). 15 rutas de nueve duelos; progreso guardado y Elías desbloqueable tras 7 de las 14 campañas iniciales. 60 fotogramas de caída: cuatro poses por luchador.
 
 **Versión 0.23 — Historia y especiales:** [Jugar en el navegador](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v023_repo.html) · [HTML](output/FLESH_CODE_v023_repo.html). 15 luchadores, 45 retratos expresivos, 12 fondos nuevos, 15 especiales y campañas bilingües. Elías se desbloquea al completar una campaña. Las nueve incorporaciones utilizan atlas iniciales de 16 poses; falta pulir animaciones y balance.
