@@ -10,7 +10,9 @@ Estoy desarrollando un juego de lucha 2D ambientado en un futuro donde dos antig
 
 ## Cómo probarlo
 
-**Versión 0.25.1 — Combate aéreo y balance (actual):** [Jugar](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v0251_repo.html). Ajuste de apoyos en el piso, daño y pausas de recuperación de la CPU. Mantiene la arena despejada de Vera y los nuevos sprites.
+**Versión 0.26 — Guion y facciones (actual):** [Jugar](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v026_repo.html). 15 campañas reescritas, 135 capítulos con narración, diálogos previos y desenlaces. [Guion completo](docs/guion-v026-es.md).
+
+**Versión 0.25.1 — Combate aéreo y balance:** [Jugar](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v0251_repo.html). Ajuste de apoyos en el piso, daño y pausas de recuperación de la CPU. Mantiene la arena despejada de Vera y los nuevos sprites.
 
 **Versión 0.25 — Refugio y combate aéreo:** [Jugar](https://raw.githack.com/nulluser4047/flesh_code/main/output/FLESH_CODE_v025_repo.html). Arena de Vera despejada, 45 poses de salto y ataque aéreo, IA con persecución, contragolpes, dobles saltos y recuperación. Se conserva el progreso de la v0.24.
 
